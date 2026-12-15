@@ -1,0 +1,427 @@
+{
+ "run": "2026-12-14T23:25:50",
+ "minutes": 112.5,
+ "integrity": {
+  "archive": "data\\archive\\EOG_ConvertedData.tar.gz",
+  "archive_bytes": 15053448074,
+  "bytes_read": 15053448074,
+  "md5": "e9f39854a968dbb96723c731fc4ff3ee",
+  "sha256": "a9177a87dcd57bd13e5c959adb751645e87b7ce2752b8b1fb1ee1327f50d7b31",
+  "published_md5": "5bfeec2eac0ecb66c342318a11d62f11",
+  "gzip_members": [
+   {
+    "crc_stored": "0x8155fba5",
+    "crc_computed": "0x138b71c0",
+    "isize_stored": 2167672832,
+    "isize_computed_mod_2_32": 2167672832,
+    "uncompressed_bytes": 15052574720,
+    "crc_ok": false,
+    "isize_ok": true
+   }
+  ],
+  "gzip_errors": [],
+  "file_members": 450,
+  "sha256_mismatch_vs_E0_inventory": []
+ },
+ "elements_checked": 3600,
+ "elements_failed": 2,
+ "members_with_failures": [
+  "EOG_ConvertedData/EOG_session1_sub3_reaching_MI.mat",
+  "EOG_ConvertedData/EOG_session2_sub3_reaching_MI.mat"
+ ],
+ "damaged": [
+  {
+   "member": "EOG_ConvertedData/EOG_session2_sub3_reaching_MI.mat",
+   "element": 5,
+   "element_offset": 28856117,
+   "compressed_bytes": 14394575,
+   "zlib_error": "Error -3 while decompressing data: invalid distance code",
+   "zlib_error_input_offset": 1044972,
+   "zlib_prefix_bytes": 3581594,
+   "zlib_error_fraction_of_compressed": 0.072595,
+   "inner_header": {
+    "miMATRIX_nbytes": 16855848,
+    "expected_total_bytes": 16855856,
+    "class": 10,
+    "dims": [
+     8427900,
+     1
+    ],
+    "name": "ch3",
+    "data_type": 3,
+    "data_nbytes": 16855800,
+    "data_start": 56
+   },
+   "pure_python_seconds": 5.7,
+   "pure_python_error": "invalid distance code",
+   "pure_python_output_bytes": 3581594,
+   "pure_python_equals_zlib_prefix": true,
+   "pure_python_common_bytes": 3581594,
+   "n_blocks_started": 2,
+   "error_block": {
+    "index": 1,
+    "bit": 8359534,
+    "out_start": 3581481,
+    "type": 1,
+    "final": 1
+   },
+   "error_bit_in_deflate": 8359766,
+   "error_block_completed_blocks_before": 1,
+   "block_types_seen": [
+    1,
+    2
+   ],
+   "median_block_output_bytes": 3581481,
+   "T": 8427900,
+   "clab": "vEOG_U",
+   "samples_before_zlib_error": 1790769,
+   "samples_before_error_block": 1790712,
+   "samples_between_block_start_and_error": 57,
+   "missing_from_block_start": 6637188,
+   "valid_fraction_block_rule": 0.212474,
+   "cut_time_s_block_rule": 716.2848,
+   "recording_duration_s": 3371.16,
+   "plausibility": {
+    "p99_99_abs_diff_before_block": 0.0,
+    "max_abs_diff_last_1s_before_block": 50519,
+    "max_abs_diff_block_start_to_zlib_error": 63670,
+    "abs_max_sample_before_block": 31749,
+    "abs_max_sample_block_start_to_error": 32558
+   },
+   "trials_total": 300,
+   "trials_window_touching_missing": 237,
+   "trials_cue_in_missing": 236,
+   "first_trial_touching_missing": 64,
+   "canonical_id": "sub03_ses2_reaching_MI",
+   "tar_offset_member_data": 552875520,
+   "member_size": 57794549,
+   "localization": {
+    "first_implausible_sample": 34,
+    "first_implausible_rule": "constant run >= 2500 samples",
+    "deflate_offset_in_member": 28856127,
+    "tar_offset_deflate_start": 581731647,
+    "zero_run": {
+     "deflate_byte": 193,
+     "length": 1044480,
+     "pages": 255.0,
+     "member_offset": 28856320,
+     "member_offset_mod_4096": 0,
+     "tar_offset": 581731840,
+     "gz_bytes_encoding_the_run": 1677,
+     "gz_offset": 581810058,
+     "in_gz_as": "compressed (deflate symbols)"
+    },
+    "symbol_trace_seconds": 7.2,
+    "first_implausible_symbol": {
+     "bit_start": 1529,
+     "bit_end": 1538,
+     "out_start": 124,
+     "out_end": 125,
+     "deflate_byte": 191
+    },
+    "first_damaged_byte_rule": "start of the zero run",
+    "first_damaged_deflate_byte": 193,
+    "first_damaged_tar_offset": 581731840,
+    "valid_output_bytes": 125,
+    "valid_samples": 34,
+    "resync": {
+     "scan_from_deflate_byte": 1044673,
+     "cluster": [
+      8396425,
+      8396426,
+      8396427,
+      8396428,
+      8396429,
+      8396464
+     ],
+     "candidates": [
+      {
+       "bit": 8396425,
+       "blocks": 3814,
+       "err": null,
+       "exact_end": true,
+       "out": 15618864,
+       "unknown": 0
+      },
+      {
+       "bit": 8396426,
+       "blocks": 3814,
+       "err": null,
+       "exact_end": true,
+       "out": 15618864,
+       "unknown": 0
+      },
+      {
+       "bit": 8396427,
+       "blocks": 3814,
+       "err": null,
+       "exact_end": true,
+       "out": 15618864,
+       "unknown": 0
+      },
+      {
+       "bit": 8396428,
+       "blocks": 3814,
+       "err": null,
+       "exact_end": true,
+       "out": 15618864,
+       "unknown": 0
+      },
+      {
+       "bit": 8396429,
+       "blocks": 3814,
+       "err": null,
+       "exact_end": true,
+       "out": 15618864,
+       "unknown": 0
+      },
+      {
+       "bit": 8396464,
+       "blocks": 3813,
+       "err": null,
+       "exact_end": true,
+       "out": 15618864,
+       "unknown": 0
+      }
+     ],
+     "seconds": 5886.4,
+     "exact_candidates": 6,
+     "common_suffix_agrees": true,
+     "recovered_output_bytes": 15618864,
+     "recovered_inner_byte_start": 1236992,
+     "recovered_first_sample": 618468,
+     "recovered_samples": 7809432,
+     "recovered_known_samples": 7809432,
+     "recovered_max_abs_diff": 892,
+     "recovered_first_implausible": null,
+     "recovered_implausible_rule": null,
+     "resync_deflate_byte": 1049553,
+     "recoverable": true
+    },
+    "lost_samples_with_recovery": [
+     34,
+     618468
+    ],
+    "trials_cue_window_touching_lost_prefix_only": 300,
+    "trials_cue_window_touching_lost_with_recovery": 21
+   }
+  },
+  {
+   "member": "EOG_ConvertedData/EOG_session1_sub3_reaching_MI.mat",
+   "element": 3,
+   "element_offset": 3870,
+   "compressed_bytes": 15171715,
+   "zlib_error": "Error -3 while decompressing data: invalid literal/lengths set",
+   "zlib_error_input_offset": 14029711,
+   "zlib_prefix_bytes": 18554939,
+   "zlib_error_fraction_of_compressed": 0.924728,
+   "inner_header": {
+    "miMATRIX_nbytes": 20045048,
+    "expected_total_bytes": 20045056,
+    "class": 10,
+    "dims": [
+     10022500,
+     1
+    ],
+    "name": "ch1",
+    "data_type": 3,
+    "data_nbytes": 20045000,
+    "data_start": 56
+   },
+   "pure_python_seconds": 36.0,
+   "pure_python_error": "invalid literal/lengths set",
+   "pure_python_output_bytes": 18554939,
+   "pure_python_equals_zlib_prefix": true,
+   "pure_python_common_bytes": 18554939,
+   "n_blocks_started": 4531,
+   "error_block": {
+    "index": 4530,
+    "bit": 112237000,
+    "out_start": 18554939,
+    "type": 2,
+    "final": 0
+   },
+   "error_bit_in_deflate": 112237673,
+   "error_block_completed_blocks_before": 4530,
+   "block_types_seen": [
+    0,
+    2
+   ],
+   "median_block_output_bytes": 4096,
+   "T": 10022500,
+   "clab": "hEOG_L",
+   "samples_before_zlib_error": 9277441,
+   "samples_before_error_block": 9277441,
+   "samples_between_block_start_and_error": 0,
+   "missing_from_block_start": 745059,
+   "valid_fraction_block_rule": 0.925661,
+   "cut_time_s_block_rule": 3710.9764,
+   "recording_duration_s": 4009.0,
+   "plausibility": {
+    "p99_99_abs_diff_before_block": 205.0,
+    "max_abs_diff_last_1s_before_block": 61952,
+    "max_abs_diff_block_start_to_zlib_error": null,
+    "abs_max_sample_before_block": 32767,
+    "abs_max_sample_block_start_to_error": null
+   },
+   "trials_total": 300,
+   "trials_window_touching_missing": 27,
+   "trials_cue_in_missing": 27,
+   "first_trial_touching_missing": 274,
+   "canonical_id": "sub03_ses1_reaching_MI",
+   "tar_offset_member_data": 14990842368,
+   "member_size": 61723690,
+   "localization": {
+    "first_implausible_sample": 9276808,
+    "first_implausible_rule": "jump > 8192",
+    "deflate_offset_in_member": 3880,
+    "tar_offset_deflate_start": 14990846248,
+    "symbol_trace_seconds": 61.4,
+    "first_implausible_symbol": {
+     "bit_start": 112229573,
+     "bit_end": 112229582,
+     "out_start": 18553672,
+     "out_end": 18553673,
+     "deflate_byte": 14028696
+    },
+    "gz_page": {
+     "gz_offset_first_implausible_symbol_byte": 15005749248,
+     "gz_page_start": 15005749248,
+     "gz_page_start_mod_4096": 0,
+     "bytes_from_page_start": 0,
+     "stored_1to1_around": true
+    },
+    "first_damaged_byte_rule": "start of the 4 KiB .gz page holding the first byte of the symbol that produced the first implausible sample",
+    "first_damaged_deflate_byte": 14028696,
+    "first_damaged_tar_offset": 15004874944,
+    "valid_output_bytes": 18553671,
+    "valid_samples": 9276807,
+    "resync": {
+     "scan_from_deflate_byte": 14028696,
+     "cluster": [
+      112284729,
+      112284745,
+      112284766,
+      112284767,
+      112284768,
+      112284769,
+      112284770,
+      112284771,
+      112284772,
+      112284773,
+      112284808
+     ],
+     "candidates": [
+      {
+       "bit": 112284729,
+       "blocks": 363,
+       "err": null,
+       "exact_end": true,
+       "out": 1481988,
+       "unknown": 0
+      },
+      {
+       "bit": 112284745,
+       "blocks": 363,
+       "err": null,
+       "exact_end": true,
+       "out": 1481986,
+       "unknown": 0
+      },
+      {
+       "bit": 112284766,
+       "blocks": 362,
+       "err": null,
+       "exact_end": true,
+       "out": 1481984,
+       "unknown": 0
+      },
+      {
+       "bit": 112284767,
+       "blocks": 362,
+       "err": null,
+       "exact_end": true,
+       "out": 1481984,
+       "unknown": 0
+      },
+      {
+       "bit": 112284768,
+       "blocks": 362,
+       "err": null,
+       "exact_end": true,
+       "out": 1481984,
+       "unknown": 0
+      },
+      {
+       "bit": 112284769,
+       "blocks": 362,
+       "err": null,
+       "exact_end": true,
+       "out": 1481984,
+       "unknown": 0
+      },
+      {
+       "bit": 112284770,
+       "blocks": 362,
+       "err": null,
+       "exact_end": true,
+       "out": 1481984,
+       "unknown": 0
+      },
+      {
+       "bit": 112284771,
+       "blocks": 362,
+       "err": null,
+       "exact_end": true,
+       "out": 1481984,
+       "unknown": 0
+      },
+      {
+       "bit": 112284772,
+       "blocks": 362,
+       "err": null,
+       "exact_end": true,
+       "out": 1481984,
+       "unknown": 0
+      },
+      {
+       "bit": 112284773,
+       "blocks": 362,
+       "err": null,
+       "exact_end": true,
+       "out": 1481984,
+       "unknown": 0
+      },
+      {
+       "bit": 112284808,
+       "blocks": 361,
+       "err": null,
+       "exact_end": true,
+       "out": 1481984,
+       "unknown": 0
+      }
+     ],
+     "seconds": 38.9,
+     "exact_candidates": 11,
+     "common_suffix_agrees": true,
+     "recovered_output_bytes": 1481984,
+     "recovered_inner_byte_start": 18563072,
+     "recovered_first_sample": 9281508,
+     "recovered_samples": 740992,
+     "recovered_known_samples": 740992,
+     "recovered_max_abs_diff": 229,
+     "recovered_first_implausible": null,
+     "recovered_implausible_rule": null,
+     "resync_deflate_byte": 14035595,
+     "recoverable": true
+    },
+    "lost_samples_with_recovery": [
+     9276807,
+     9281508
+    ],
+    "trials_cue_window_touching_lost_prefix_only": 27,
+    "trials_cue_window_touching_lost_with_recovery": 1
+   }
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+class_id,task,cue_code,class_name_canonical,file_spellings,n_trials
+0,reaching,11,Forward,Forward:7500,7500
+1,reaching,21,Backward,Backward:7500,7500
+2,reaching,31,Left,Left:7500,7500
+3,reaching,41,Right,Right:7500,7500
+4,reaching,51,Up,Up:7500,7500
+5,reaching,61,Down,Down:7500,7500
+6,multigrasp,11,Cylindrical,Cylindrical:7500,7500
+7,multigrasp,21,Spherical,Spherical:7500,7500
+8,multigrasp,61,Lumbrical,Lumbrical:7500,7500
+9,twist,91,Twist_Left,Left:7050 | Twist_Left:450,7500
+10,twist,101,Twist_Right,Right:7050 | Twist_Right:450,7500
