@@ -556,3 +556,7 @@ Recordings whose label match differs between the primary rule and the post-hoc p
 | sub25_ses3_twist_realMove | realMove | 0.465 | False | 0.590 | True | 0.333 |
 
 Per-recording values for all 450: reports/emg_condition_check.csv; per trial: reports/emg_condition_check_trials.csv (posthoc_* columns are the diagnostic).
+
+## Note (2026-12-21)
+
+The EMG electrode placement is documented in the paper, Jeong et al. 2020 (GigaScience 9(10), giaa098, section "EMG signals"): six electrodes over extensor carpi ulnaris, extensor digitorum, flexor carpi radialis, flexor carpi ulnaris, biceps brachii and triceps brachii, and a seventh on the elbow, over no muscle. The statement above that no placement is documented refers to the GigaDB files and Readme only. See README.md:173-177 and reports/gigadb_docs_summary.md:42. The text above is unchanged.

@@ -39,7 +39,7 @@ Sample_Data contents:
 - **Channels:** 1–31 and 36–64 are EEG, 32–35 EOG and 65–71 EMG.
   - The Readme labels the EOG channels EOG_1..EOG_4; the files and vhdr use hEOG_L, hEOG_R, vEOG_U and vEOG_D.
   - The EMG channels are EMG_1..EMG_6 and EMG_Ref (EMG_ref in the files).
-  - **The documentation gives no muscle placement for any EMG electrode, and no meaning for EMG_ref beyond its name.**
+  - **GigaDB's Readme and the files give no muscle placement for any EMG electrode, and no meaning for EMG_ref beyond its name. The paper does:** Jeong et al. 2020 (GigaScience 9(10), giaa098, section "EMG signals") place six electrodes over extensor carpi ulnaris, extensor digitorum, flexor carpi radialis, flexor carpi ulnaris, biceps brachii and triceps brachii, and a seventh "on the elbow of the right arm, which is a non–muscle movement area, as an alternative reference signal". The paper does not map EMG_1..EMG_6 to these muscles. That EMG_ref is the elbow electrode is our inference.
   - In the raw header, EMG_ref is an ordinary recorded channel: its own physical channel 71, the same 10 µV LSB, its own impedance (3 kΩ). The reference field is empty for all 71 channels, so EMG_1..6 are not recorded relative to EMG_ref.
   - The authors' own EMG plots (Revision code) treat all 7, including EMG_ref, as "EMG channels".
 - **Known issues:** none are mentioned: no shared recordings, mislabelled files or marker irregularities. There are only small typos (`mrk.mics` for `mrk.misc`; "Class lebels").

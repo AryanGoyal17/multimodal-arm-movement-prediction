@@ -132,6 +132,9 @@ Always run Python as `.\.venv\Scripts\python.exe -I -u <script>`.
 | `tools/verify_lossless.py` | E2: independent re-stream + bit-for-bit verification; prints `{EMG,EOG} VERIFY PASSED 450/450` or `... FAILED n/450` |
 | `tools/emg_e3_checks.py` | E3: EMG condition and onset checks -> `reports/emg_condition_check*`, `reports/emg_onset_check*` |
 | `tools/assess_eog_damage.py` | read-only EOG archive damage assessment: every MAT element, localization, valid prefix, resync -> `reports/eog_damage_assessment.md` |
+| `tools/load_data.py` | **the** loader for downstream code: `load_recording(path)` (EMG/EOG recording folder -> float64 µV, NaN + validity mask from `channel_valid.npy`/`damaged_channels`, fs, channels, markers) and `load_tables(root)` (the five tables with one fixed dtype map from the full tables); raises `LoadError` on any inconsistency |
+| `tools/test_load_data.py` | tests for `load_data.py` (`--sample-root <dir>`; `--scan` counts -32768/+32767 outside masks in the full EMG/EOG caches, report only) |
+| `tools/share_sample/` | builds and checks the shareable EMG/EOG sample: `build_sample.py --data-version data-v1 --out-root <dir>` (selection in `selection.py`, README source `README_sample.md`, checks in `check_sample.py`) |
 
 Trial-level rules: use only the KEPT segment of each recording (`segments.csv`) for anything recording-level;
 never use `unlabeled_intervals.csv` as rest/baseline/normalisation data; locate epochs from the cue.
@@ -168,8 +171,10 @@ From GigaDB's documentation and scripts (`reports/gigadb_docs_summary.md`) and t
   the converted markers or in `trials.csv`. The class is shown 3 s before the cue, so **cue − 3 s to cue is a
   preparation window, not a neutral baseline.**
 - **EMG_ref** is an ordinary recorded electrode against the amplifier's common reference. It is not subtracted from
-  EMG_1..EMG_6, and its site is not documented. It reacts to movement like the muscle channels, so it is not a quiet
-  reference.
+  EMG_1..EMG_6. The files do not give its site, but the paper (Jeong et al. 2020, GigaScience 9(10), giaa098) puts
+  six EMG electrodes over forearm and upper-arm muscles and a seventh on the elbow, over no muscle; we take EMG_ref to
+  be that one (our inference; `reports/gigadb_docs_summary.md`). The paper does not map EMG_1..EMG_6 to muscles. It
+  reacts to movement like the muscle channels, so it is not a quiet reference.
 - **Two damaged EOG channels (archive damage; documented exception EOG-GIGADB-SERVED-2026-12-14).** GigaDB serves
   an `EOG_ConvertedData.tar.gz` whose MD5 differs from the published one and whose gzip CRC fails. Exactly two
   variables are damaged (evidence: `reports/eog_damage_assessment.md`):
