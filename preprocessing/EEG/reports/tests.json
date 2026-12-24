@@ -1,0 +1,86 @@
+{
+ "1 causality (full vs first 60 %)": {
+  "group": "required",
+  "passed": true,
+  "detail": "sub23_ses2_multigrasp_realMove (T=379820, first 227892): EEG rel diff 0.0e+00, mask True, eye-cleaned rel diff 0.0e+00 (NaN pattern equal True), trial flags (90 trials) True, saved eeg.npy == float32(recomputed) True; sub12_ses1_twist_MI (T=541840, first 325104): EEG rel diff 0.0e+00, mask True, eye-cleaned rel diff 0.0e+00 (NaN pattern equal True), trial flags (56 trials) True, saved eeg.npy == float32(recomputed) True; sub03_ses1_reaching_MI (T=1002250, first 601350): EEG rel diff 0.0e+00, mask True, eye-cleaned rel diff 0.0e+00 (NaN pattern equal True), trial flags (155 trials) True, saved eeg.npy == float32(recomputed) True; sub03_ses2_reaching_MI (T=842790, first 505674): EEG rel diff 0.0e+00, mask True, eye-cleaned rel diff 0.0e+00 (NaN pattern equal True), trial flags (179 trials) True, saved eeg.npy == float32(recomputed) True",
+  "seconds": 56.4
+ },
+ "2 two runs give identical hashes": {
+  "group": "required",
+  "passed": true,
+  "detail": "second, separate run recomputed 192 files: 0 sha256 mismatches, 0 missing, 0 extra (manifest 192 files)",
+  "seconds": 0.0
+ },
+ "3 trial rows in = out, original columns unchanged": {
+  "group": "required",
+  "passed": true,
+  "detail": "36 recordings: rows in 6600, rows out 6600; all 21 original columns identical as text (order kept) in all recordings: True",
+  "seconds": 1.4
+ },
+ "4 mean over 61 channels is zero": {
+  "group": "required",
+  "passed": true,
+  "detail": "float64 before saving, max |mean of 61 channels| / max |x|: 4.1e-17 over 36 recordings (recomputed in test 1: 4.3e-17); tolerance 1e-12. After float32 rounding (saved file, sub23_ses1_twist_realMove): max |mean| = 1.3e-06 uV",
+  "seconds": 0.3
+ },
+ "5 no NaN in saved EEG; missing EOG -> NaN only in eye-cleaned output": {
+  "group": "required",
+  "passed": true,
+  "detail": "non-finite values in the 36 saved EEG files: 0; sub03_ses1_reaching_MI (hEOG_L valid to sample 9276807 at 2500 Hz): eye-cleaned NaN rows 74613 of 1002250, exactly where EOG is missing (incl. the 22-sample start edge): True; saved EEG finite; trials eye_clean_available False: 27/300 consistent True; sub03_ses2_reaching_MI (vEOG_U valid to sample 34 at 2500 Hz): eye-cleaned NaN rows 842790 of 842790, exactly where EOG is missing (incl. the 22-sample start edge): True; saved EEG finite; trials eye_clean_available False: 300/300 consistent True; all other recordings: eye_clean_available True for every trial",
+  "seconds": 40.6
+ },
+ "6 injected eye signal recovered": {
+  "group": "required",
+  "passed": true,
+  "detail": "recovered weights: max error 0.702 % (H), 0.495 % (V) of max |true weight| (tolerance 1 %); cleaned vs true clean EEG max rel diff 0.033; missing H -> NaN and eye_clean_available False only there: True",
+  "seconds": 11.1
+ },
+ "7 no session-3 signal file opened": {
+  "group": "required",
+  "passed": true,
+  "detail": "pipeline run opened 414 data files (72 signal.npy), session 3: 0; verify run: 0; these tests: 0; deliberate attempts refused before opening: [('load_eeg', True), ('open()', True), ('np.load EOG', True), ('eye_signals', True)]",
+  "seconds": 0.0
+ },
+ "to_250hz impulse": {
+  "group": "additional",
+  "passed": true,
+  "detail": "peak at m: True; y[m+j] == h[220-10j] exactly: True; support -22..22; off-grid impulse support exact: True",
+  "seconds": 0.0
+ },
+ "to_250hz step": {
+  "group": "additional",
+  "passed": true,
+  "detail": "max |y - cumulative taps| = 1.3e-15; before step exactly 0: True; after step |y-1| max 1.1e-16 (DC gain 1)",
+  "seconds": 0.0
+ },
+ "to_250hz gap / missing end": {
+  "group": "additional",
+  "passed": true,
+  "detail": "gap 37 samples -> NaN exactly where the window touches it (48 outputs): True; other outputs identical to the gap-free result: True; missing end -> 44 NaN (window + both 22-sample edges): True; 2-D == per column: True",
+  "seconds": 0.1
+ },
+ "to_250hz reproduces the EEG cache": {
+  "group": "additional",
+  "passed": true,
+  "detail": "sub01_ses1_reaching_realMove channels [1, 18, 60] from the original 2500 Hz file: max |to_250hz - cache| = 1.000000 x (cache resolution / 2), i.e. within the cache's own rounding",
+  "seconds": 4.2
+ },
+ "EEG loader vs np.load + scale": {
+  "group": "additional",
+  "passed": true,
+  "detail": "sub23_ses1_twist_realMove: load_eeg == np.load * scale_per_channel exactly: True; shape (264160, 60)",
+  "seconds": 0.5
+ },
+ "bad-channel rules fire on injected faults": {
+  "group": "additional",
+  "passed": true,
+  "detail": "unchanged recording: 0 failing channels; flat: C3 fails 'flat' True (rules fired ['flat', 'amplitude', 'correlation']; other channels failing []); amplitude: C3 fails 'amplitude' True (rules fired ['amplitude', 'spikes']; other channels failing []); correlation: C3 fails 'correlation' True (rules fired ['correlation']; other channels failing []); spikes: C3 fails 'spikes' True (rules fired ['spikes']; other channels failing []); decision rule on synthetic counts (bad = more than 6 of 12; one-session = more than 3 of 6 in exactly one session): True",
+  "seconds": 10.9
+ },
+ "spherical-spline repair (leave-one-out)": {
+  "group": "additional",
+  "passed": true,
+  "detail": "sub23_ses1_twist_realMove: leave-one-out r median 0.965 (min 0.8), lowest [('FC2', 0.75), ('FC6', 0.82), ('T8', 0.83)]; repair matrix for a test set C3+FC1: weights sum to 1 (incl. FCz), identity rows for good channels, bad channels not used as sources: True",
+  "seconds": 11.0
+ }
+}

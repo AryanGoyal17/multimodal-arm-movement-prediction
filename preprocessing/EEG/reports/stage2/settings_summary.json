@@ -1,0 +1,926 @@
+{
+ "config_hash": "5ef5625cb5cb1e53f222d1771b72beb7c4446651d01f78a8cf2ba69f2dbf00c9",
+ "k": 6.0,
+ "max_bad_channels": 6,
+ "missing": [],
+ "skipped": [],
+ "subjects": {
+  "sub01": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 24083,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.043668424476463345,
+     "flagged_cells_pct_good_channels": 0.043668424476463345,
+     "flagged_windows": 189,
+     "flagged_windows_pct": 0.7847859485944442,
+     "usable_windows": 24083
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.01612479065454193,
+     "flagged_cells_pct_good_channels": 0.01612479065454193,
+     "flagged_windows": 103,
+     "flagged_windows_pct": 0.4276875804509405,
+     "usable_windows": 24083
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0024913839637918864,
+     "flagged_cells_pct_good_channels": 0.0024913839637918864,
+     "flagged_windows": 28,
+     "flagged_windows_pct": 0.1162645849769547,
+     "usable_windows": 24083
+    }
+   }
+  },
+  "sub02": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 23464,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.04439424934651665,
+     "flagged_cells_pct_good_channels": 0.04439424934651665,
+     "flagged_windows": 112,
+     "flagged_windows_pct": 0.477326968973747,
+     "usable_windows": 23464
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.010654619843163996,
+     "flagged_cells_pct_good_channels": 0.010654619843163996,
+     "flagged_windows": 46,
+     "flagged_windows_pct": 0.19604500511421752,
+     "usable_windows": 23464
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0002130923968632799,
+     "flagged_cells_pct_good_channels": 0.0002130923968632799,
+     "flagged_windows": 3,
+     "flagged_windows_pct": 0.012785543811796795,
+     "usable_windows": 23464
+    }
+   }
+  },
+  "sub03": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 24267,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.1381162346671062,
+     "flagged_cells_pct_good_channels": 0.1381162346671062,
+     "flagged_windows": 634,
+     "flagged_windows_pct": 2.612601475254461,
+     "usable_windows": 24267
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.053021249708108405,
+     "flagged_cells_pct_good_channels": 0.053021249708108405,
+     "flagged_windows": 322,
+     "flagged_windows_pct": 1.3269048502081016,
+     "usable_windows": 24267
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0061125533989917725,
+     "flagged_cells_pct_good_channels": 0.0061125533989917725,
+     "flagged_windows": 58,
+     "flagged_windows_pct": 0.23900770593810525,
+     "usable_windows": 24267
+    }
+   }
+  },
+  "sub04": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "P2": 2
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 23442,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.07507891818104258,
+     "flagged_cells_pct_good_channels": 0.07507891818104258,
+     "flagged_windows": 451,
+     "flagged_windows_pct": 1.9238972783892159,
+     "usable_windows": 23442
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.026803742570315387,
+     "flagged_cells_pct_good_channels": 0.026803742570315387,
+     "flagged_windows": 194,
+     "flagged_windows_pct": 0.8275744390410374,
+     "usable_windows": 23442
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.003910360321929301,
+     "flagged_cells_pct_good_channels": 0.003910360321929301,
+     "flagged_windows": 38,
+     "flagged_windows_pct": 0.1621022097090692,
+     "usable_windows": 23442
+    }
+   }
+  },
+  "sub05": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "CP3": 2
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 23457,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.1247673047135894,
+     "flagged_cells_pct_good_channels": 0.1247673047135894,
+     "flagged_windows": 866,
+     "flagged_windows_pct": 3.6918617043952766,
+     "usable_windows": 23457
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.06927569595429936,
+     "flagged_cells_pct_good_channels": 0.06927569595429936,
+     "flagged_windows": 607,
+     "flagged_windows_pct": 2.5877136888775207,
+     "usable_windows": 23457
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.02067613079251396,
+     "flagged_cells_pct_good_channels": 0.02067613079251396,
+     "flagged_windows": 253,
+     "flagged_windows_pct": 1.078569297011553,
+     "usable_windows": 23457
+    }
+   }
+  },
+  "sub06": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "F7": 1
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 24103,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.02136663485873128,
+     "flagged_cells_pct_good_channels": 0.02136663485873128,
+     "flagged_windows": 196,
+     "flagged_windows_pct": 0.8131767829730739,
+     "usable_windows": 24103
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.004079713451990762,
+     "flagged_cells_pct_good_channels": 0.004079713451990762,
+     "flagged_windows": 21,
+     "flagged_windows_pct": 0.0871260838899722,
+     "usable_windows": 24103
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.00027659074250784824,
+     "flagged_cells_pct_good_channels": 0.00027659074250784824,
+     "flagged_windows": 3,
+     "flagged_windows_pct": 0.012446583412853172,
+     "usable_windows": 24103
+    }
+   }
+  },
+  "sub07": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 23461,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.015344614466561528,
+     "flagged_cells_pct_good_channels": 0.015344614466561528,
+     "flagged_windows": 82,
+     "flagged_windows_pct": 0.34951621840501257,
+     "usable_windows": 23461
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.003836153616640382,
+     "flagged_cells_pct_good_channels": 0.003836153616640382,
+     "flagged_windows": 22,
+     "flagged_windows_pct": 0.09377264396232045,
+     "usable_windows": 23461
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0009235184632652772,
+     "flagged_cells_pct_good_channels": 0.0009235184632652772,
+     "flagged_windows": 4,
+     "flagged_windows_pct": 0.01704957162951281,
+     "usable_windows": 23461
+    }
+   }
+  },
+  "sub08": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "C1": 1
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 23789,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.2749870388274693,
+     "flagged_cells_pct_good_channels": 0.2749870388274693,
+     "flagged_windows": 299,
+     "flagged_windows_pct": 1.256883433519694,
+     "usable_windows": 23789
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.1623299283982793,
+     "flagged_cells_pct_good_channels": 0.1623299283982793,
+     "flagged_windows": 182,
+     "flagged_windows_pct": 0.7650594812728572,
+     "usable_windows": 23789
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0531057771799291,
+     "flagged_cells_pct_good_channels": 0.0531057771799291,
+     "flagged_windows": 126,
+     "flagged_windows_pct": 0.5296565639581319,
+     "usable_windows": 23789
+    }
+   }
+  },
+  "sub09": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "FC4": 1,
+    "T8": 1
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 23461,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.19912478865635166,
+     "flagged_cells_pct_good_channels": 0.19912478865635166,
+     "flagged_windows": 1148,
+     "flagged_windows_pct": 4.893227057670176,
+     "usable_windows": 23461
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.09299120526263445,
+     "flagged_cells_pct_good_channels": 0.09299120526263445,
+     "flagged_windows": 675,
+     "flagged_windows_pct": 2.8771152124802866,
+     "usable_windows": 23461
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.040350652856513645,
+     "flagged_cells_pct_good_channels": 0.040350652856513645,
+     "flagged_windows": 462,
+     "flagged_windows_pct": 1.9692255232087295,
+     "usable_windows": 23461
+    }
+   }
+  },
+  "sub10": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 26998,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.015001111193421734,
+     "flagged_cells_pct_good_channels": 0.015001111193421734,
+     "flagged_windows": 83,
+     "flagged_windows_pct": 0.30743018001333433,
+     "usable_windows": 26998
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.005000370397807245,
+     "flagged_cells_pct_good_channels": 0.005000370397807245,
+     "flagged_windows": 39,
+     "flagged_windows_pct": 0.14445514482554264,
+     "usable_windows": 26998
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0003703978072449811,
+     "flagged_cells_pct_good_channels": 0.0003703978072449811,
+     "flagged_windows": 3,
+     "flagged_windows_pct": 0.011111934217349434,
+     "usable_windows": 26998
+    }
+   }
+  },
+  "sub11": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 23479,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.04770220196771583,
+     "flagged_cells_pct_good_channels": 0.04770220196771583,
+     "flagged_windows": 119,
+     "flagged_windows_pct": 0.5068358959069807,
+     "usable_windows": 23479
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.027471357383193493,
+     "flagged_cells_pct_good_channels": 0.027471357383193493,
+     "flagged_windows": 71,
+     "flagged_windows_pct": 0.3023978874739129,
+     "usable_windows": 23479
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0029104022033874244,
+     "flagged_cells_pct_good_channels": 0.0029104022033874244,
+     "flagged_windows": 25,
+     "flagged_windows_pct": 0.10647812939222284,
+     "usable_windows": 23479
+    }
+   }
+  },
+  "sub12": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "Fp2": 2
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 27029,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.058085759739539014,
+     "flagged_cells_pct_good_channels": 0.058085759739539014,
+     "flagged_windows": 357,
+     "flagged_windows_pct": 1.3208035813385623,
+     "usable_windows": 27029
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.006597851690159952,
+     "flagged_cells_pct_good_channels": 0.006597851690159952,
+     "flagged_windows": 55,
+     "flagged_windows_pct": 0.20348514558437233,
+     "usable_windows": 27029
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0,
+     "flagged_cells_pct_good_channels": 0.0,
+     "flagged_windows": 0,
+     "flagged_windows_pct": 0.0,
+     "usable_windows": 27029
+    }
+   }
+  },
+  "sub13": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "FC1": 1,
+    "FC2": 1,
+    "FC3": 1,
+    "FC4": 1,
+    "FC5": 2,
+    "FC6": 1,
+    "FT7": 1,
+    "FT8": 2,
+    "T8": 1
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 23717,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.7799609281668564,
+     "flagged_cells_pct_good_channels": 0.7799609281668564,
+     "flagged_windows": 1474,
+     "flagged_windows_pct": 6.214951300754733,
+     "usable_windows": 23717
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.556211437646695,
+     "flagged_cells_pct_good_channels": 0.556211437646695,
+     "flagged_windows": 1100,
+     "flagged_windows_pct": 4.638023358772188,
+     "usable_windows": 23717
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.2259279560371604,
+     "flagged_cells_pct_good_channels": 0.2259279560371604,
+     "flagged_windows": 650,
+     "flagged_windows_pct": 2.7406501665472023,
+     "usable_windows": 23717
+    }
+   }
+  },
+  "sub14": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "FC2": 1
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 26703,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.05717210300964935,
+     "flagged_cells_pct_good_channels": 0.05717210300964935,
+     "flagged_windows": 782,
+     "flagged_windows_pct": 2.9285099052540913,
+     "usable_windows": 26703
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.016602379258260618,
+     "flagged_cells_pct_good_channels": 0.016602379258260618,
+     "flagged_windows": 255,
+     "flagged_windows_pct": 0.9549488821480733,
+     "usable_windows": 26703
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0,
+     "flagged_cells_pct_good_channels": 0.0,
+     "flagged_windows": 0,
+     "flagged_windows_pct": 0.0,
+     "usable_windows": 26703
+    }
+   }
+  },
+  "sub15": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 23670,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.006900436558231235,
+     "flagged_cells_pct_good_channels": 0.006900436558231235,
+     "flagged_windows": 62,
+     "flagged_windows_pct": 0.2619349387410224,
+     "usable_windows": 23670
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.001408252358822701,
+     "flagged_cells_pct_good_channels": 0.001408252358822701,
+     "flagged_windows": 10,
+     "flagged_windows_pct": 0.04224757076468103,
+     "usable_windows": 23670
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0001408252358822701,
+     "flagged_cells_pct_good_channels": 0.0001408252358822701,
+     "flagged_windows": 1,
+     "flagged_windows_pct": 0.004224757076468103,
+     "usable_windows": 23670
+    }
+   }
+  },
+  "sub16": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 26644,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.0744382725316519,
+     "flagged_cells_pct_good_channels": 0.0744382725316519,
+     "flagged_windows": 375,
+     "flagged_windows_pct": 1.407446329379973,
+     "usable_windows": 26644
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.029900415353050092,
+     "flagged_cells_pct_good_channels": 0.029900415353050092,
+     "flagged_windows": 205,
+     "flagged_windows_pct": 0.7694039933943853,
+     "usable_windows": 26644
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.00031276585097332735,
+     "flagged_cells_pct_good_channels": 0.00031276585097332735,
+     "flagged_windows": 4,
+     "flagged_windows_pct": 0.015012760846719712,
+     "usable_windows": 26644
+    }
+   }
+  },
+  "sub17": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "C1": 1,
+    "FT8": 1,
+    "PO7": 3
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 26594,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.3960166453586022,
+     "flagged_cells_pct_good_channels": 0.3960166453586022,
+     "flagged_windows": 2616,
+     "flagged_windows_pct": 9.836805294427315,
+     "usable_windows": 26594
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.24209721491063146,
+     "flagged_cells_pct_good_channels": 0.24209721491063146,
+     "flagged_windows": 1771,
+     "flagged_windows_pct": 6.659396856433782,
+     "usable_windows": 26594
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0800932541174701,
+     "flagged_cells_pct_good_channels": 0.0800932541174701,
+     "flagged_windows": 688,
+     "flagged_windows_pct": 2.5870497104610064,
+     "usable_windows": 26594
+    }
+   }
+  },
+  "sub18": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "P2": 1
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 27564,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.6436535577806801,
+     "flagged_cells_pct_good_channels": 0.6436535577806801,
+     "flagged_windows": 2538,
+     "flagged_windows_pct": 9.207662168045276,
+     "usable_windows": 27564
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.29658249891162386,
+     "flagged_cells_pct_good_channels": 0.29658249891162386,
+     "flagged_windows": 1520,
+     "flagged_windows_pct": 5.514439123494413,
+     "usable_windows": 27564
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.027753591641271225,
+     "flagged_cells_pct_good_channels": 0.027753591641271225,
+     "flagged_windows": 294,
+     "flagged_windows_pct": 1.066608619939051,
+     "usable_windows": 27564
+    }
+   }
+  },
+  "sub19": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 23571,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.08930465402401255,
+     "flagged_cells_pct_good_channels": 0.08930465402401255,
+     "flagged_windows": 321,
+     "flagged_windows_pct": 1.3618429425989564,
+     "usable_windows": 23571
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.036273386788850705,
+     "flagged_cells_pct_good_channels": 0.036273386788850705,
+     "flagged_windows": 138,
+     "flagged_windows_pct": 0.5854651902761868,
+     "usable_windows": 23571
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.007707210838176856,
+     "flagged_cells_pct_good_channels": 0.007707210838176856,
+     "flagged_windows": 28,
+     "flagged_windows_pct": 0.11879003860676254,
+     "usable_windows": 23571
+    }
+   }
+  },
+  "sub20": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "Fp2": 1
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 23788,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.06775124712740317,
+     "flagged_cells_pct_good_channels": 0.06775124712740317,
+     "flagged_windows": 286,
+     "flagged_windows_pct": 1.2022868673280647,
+     "usable_windows": 23788
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.020318367804495262,
+     "flagged_cells_pct_good_channels": 0.020318367804495262,
+     "flagged_windows": 120,
+     "flagged_windows_pct": 0.5044560282495376,
+     "usable_windows": 23788
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0023821534667339277,
+     "flagged_cells_pct_good_channels": 0.0023821534667339277,
+     "flagged_windows": 27,
+     "flagged_windows_pct": 0.11350260635614595,
+     "usable_windows": 23788
+    }
+   }
+  },
+  "sub21": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 23969,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.07377584936098015,
+     "flagged_cells_pct_good_channels": 0.07377584936098015,
+     "flagged_windows": 203,
+     "flagged_windows_pct": 0.8469272810713838,
+     "usable_windows": 23969
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.03407178716953843,
+     "flagged_cells_pct_good_channels": 0.03407178716953843,
+     "flagged_windows": 115,
+     "flagged_windows_pct": 0.47978639075472485,
+     "usable_windows": 23969
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.0038939185336615352,
+     "flagged_cells_pct_good_channels": 0.0038939185336615352,
+     "flagged_windows": 23,
+     "flagged_windows_pct": 0.09595727815094497,
+     "usable_windows": 23969
+    }
+   }
+  },
+  "sub22": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {
+    "AFz": 1,
+    "C2": 2,
+    "Cz": 1,
+    "F1": 1,
+    "F2": 1,
+    "F4": 2,
+    "F6": 2,
+    "Fz": 1
+   },
+   "n_bad": 0,
+   "n_pooled_windows": 23940,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.08068783068783068,
+     "flagged_cells_pct_good_channels": 0.08068783068783068,
+     "flagged_windows": 860,
+     "flagged_windows_pct": 3.592314118629908,
+     "usable_windows": 23940
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.030005569479253688,
+     "flagged_cells_pct_good_channels": 0.030005569479253688,
+     "flagged_windows": 375,
+     "flagged_windows_pct": 1.5664160401002507,
+     "usable_windows": 23940
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.000278473962684489,
+     "flagged_cells_pct_good_channels": 0.000278473962684489,
+     "flagged_windows": 4,
+     "flagged_windows_pct": 0.01670843776106934,
+     "usable_windows": 23940
+    }
+   }
+  },
+  "sub23": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 23422,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.1711353997666012,
+     "flagged_cells_pct_good_channels": 0.1711353997666012,
+     "flagged_windows": 544,
+     "flagged_windows_pct": 2.32260268123986,
+     "usable_windows": 23422
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.08026641618990693,
+     "flagged_cells_pct_good_channels": 0.08026641618990693,
+     "flagged_windows": 282,
+     "flagged_windows_pct": 1.203996242848604,
+     "usable_windows": 23422
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.012737312498221045,
+     "flagged_cells_pct_good_channels": 0.012737312498221045,
+     "flagged_windows": 66,
+     "flagged_windows_pct": 0.28178635470924773,
+     "usable_windows": 23422
+    }
+   }
+  },
+  "sub24": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 23952,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.1075066800267201,
+     "flagged_cells_pct_good_channels": 0.1075066800267201,
+     "flagged_windows": 339,
+     "flagged_windows_pct": 1.4153306613226453,
+     "usable_windows": 23952
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.053440213760855046,
+     "flagged_cells_pct_good_channels": 0.053440213760855046,
+     "flagged_windows": 217,
+     "flagged_windows_pct": 0.9059786239144957,
+     "usable_windows": 23952
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.01266421732353596,
+     "flagged_cells_pct_good_channels": 0.01266421732353596,
+     "flagged_windows": 77,
+     "flagged_windows_pct": 0.3214762859051436,
+     "usable_windows": 23952
+    }
+   }
+  },
+  "sub25": {
+   "bad": [],
+   "fail_one_session_only": [],
+   "failing_recordings_per_channel": {},
+   "n_bad": 0,
+   "n_pooled_windows": 23489,
+   "settings_files_opened_by_session": {
+    "1": 24,
+    "2": 24
+   },
+   "skipped": false,
+   "spikes_by_k": {
+    "5.0": {
+     "flagged_cells_pct_all_channels": 0.09351895213362284,
+     "flagged_cells_pct_good_channels": 0.09351895213362284,
+     "flagged_windows": 274,
+     "flagged_windows_pct": 1.1665034697092256,
+     "usable_windows": 23489
+    },
+    "6.0": {
+     "flagged_cells_pct_all_channels": 0.053358309563341706,
+     "flagged_cells_pct_good_channels": 0.053358309563341706,
+     "flagged_windows": 181,
+     "flagged_windows_pct": 0.7705734599174081,
+     "usable_windows": 23489
+    },
+    "8.0": {
+     "flagged_cells_pct_all_channels": 0.012700980600848625,
+     "flagged_cells_pct_good_channels": 0.012700980600848625,
+     "flagged_windows": 67,
+     "flagged_windows_pct": 0.2852398995274384,
+     "usable_windows": 23489
+    }
+   }
+  }
+ }
+}

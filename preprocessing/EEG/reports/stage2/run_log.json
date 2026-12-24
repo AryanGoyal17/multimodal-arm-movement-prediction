@@ -1,0 +1,39 @@
+{
+ "config_hash": "5ef5625cb5cb1e53f222d1771b72beb7c4446651d01f78a8cf2ba69f2dbf00c9",
+ "manifest_files": 2325,
+ "n_recordings": 450,
+ "output_bytes": 57982552913,
+ "output_files_on_disk": 2326,
+ "phases": {
+  "process": {
+   "elapsed_s_sum": 3308.6000000000004,
+   "first_start": 1798038763.857804,
+   "invocations": 5,
+   "last_end": 1798040869.550869,
+   "wall_s": 2105.693064928055
+  },
+  "seal": {
+   "elapsed_s_sum": 710.2,
+   "first_start": 1798040660.444727,
+   "invocations": 1,
+   "last_end": 1798041370.6288204,
+   "wall_s": 710.1840934753418
+  },
+  "settings": {
+   "elapsed_s_sum": 1535.0000000000002,
+   "first_start": 1798038703.969698,
+   "invocations": 4,
+   "last_end": 1798039459.3710854,
+   "wall_s": 755.4013874530792
+  },
+  "summary": {
+   "elapsed_s_sum": 1.3,
+   "first_start": 1798039642.3044782,
+   "invocations": 1,
+   "last_end": 1798039643.5810516,
+   "wall_s": 1.2765734195709229
+  }
+ },
+ "skipped_subjects": [],
+ "trial_rows": 82500
+}
