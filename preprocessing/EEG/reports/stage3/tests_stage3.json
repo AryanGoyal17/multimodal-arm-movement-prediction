@@ -1,0 +1,768 @@
+{
+ "config_hash": "03792720b9005bf4cf224297d38a2449376e1bd053524a4460e609460322336d",
+ "passed": 7,
+ "n": 7,
+ "tests": {
+  "a causality (full vs first 60 %), 10 random session 1-2 recordings, both bands": {
+   "passed": true,
+   "detail": "10 recordings x 2 bands (sub01_ses1_reaching_realMove, sub02_ses1_twist_realMove, sub03_ses1_reaching_realMove, sub09_ses2_multigrasp_MI, sub12_ses1_twist_realMove, sub14_ses1_reaching_realMove, sub16_ses1_multigrasp_realMove, sub17_ses2_reaching_MI, sub18_ses1_multigrasp_realMove, sub23_ses2_reaching_MI): worst relative difference 0.0e+00 (tolerance 1e-09); NaN pattern, EOG availability and settled masks identical: True; recomputed steps 1-5 (float32) == saved eeg.npy: True; full-recording output == load_eeg_clean: True",
+   "rows": [
+    {
+     "recording": "sub01_ses1_reaching_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub01_ses1_reaching_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub02_ses1_twist_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub02_ses1_twist_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_reaching_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_reaching_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub09_ses2_multigrasp_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub09_ses2_multigrasp_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub12_ses1_twist_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub12_ses1_twist_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub14_ses1_reaching_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub14_ses1_reaching_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub16_ses1_multigrasp_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub16_ses1_multigrasp_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub17_ses2_reaching_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub17_ses2_reaching_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub18_ses1_multigrasp_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub18_ses1_multigrasp_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub23_ses2_reaching_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    },
+    {
+     "recording": "sub23_ses2_reaching_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "rel_diff": 0.0,
+     "same_nan": true,
+     "masks_equal": true,
+     "saved_eeg_equals_recomputed": true,
+     "full_equals_load_eeg_clean": true,
+     "passed": true
+    }
+   ],
+   "seconds": 794.3
+  },
+  "b two runs give identical output": {
+   "passed": true,
+   "detail": "4 (recording, band) pairs loaded twice: bit-identical data and masks: True",
+   "rows": [
+    {
+     "recording": "sub07_ses1_reaching_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "identical": true
+    },
+    {
+     "recording": "sub07_ses1_reaching_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "identical": true
+    },
+    {
+     "recording": "sub19_ses2_twist_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "identical": true
+    },
+    {
+     "recording": "sub19_ses2_twist_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "identical": true
+    }
+   ],
+   "seconds": 91.6
+  },
+  "c output equals the Part B code (same method and starting weights)": {
+   "passed": true,
+   "detail": "4 (recording, band) outputs vs eye_compare.running_outputs on the 10 evaluated channels: worst relative difference 0.0e+00, NaN pattern identical True; saved starting weights vs Part B pass-1 weights (12 sets): worst 0.0e+00; tolerance 1e-09; manifest code hashes = current code: True",
+   "rows": {
+    "outputs": [
+     {
+      "recording": "sub11_ses1_multigrasp_MI",
+      "band": "slow",
+      "method": "C_120s",
+      "rel_diff": 0.0,
+      "same_nan": true,
+      "passed": true
+     },
+     {
+      "recording": "sub11_ses1_multigrasp_MI",
+      "band": "rhythm",
+      "method": "D_300s",
+      "rel_diff": 0.0,
+      "same_nan": true,
+      "passed": true
+     },
+     {
+      "recording": "sub23_ses2_reaching_realMove",
+      "band": "slow",
+      "method": "C_120s",
+      "rel_diff": 0.0,
+      "same_nan": true,
+      "passed": true
+     },
+     {
+      "recording": "sub23_ses2_reaching_realMove",
+      "band": "rhythm",
+      "method": "D_300s",
+      "rel_diff": 0.0,
+      "same_nan": true,
+      "passed": true
+     }
+    ],
+    "weights": [
+     {
+      "subject": 11,
+      "set": "from_ses2",
+      "band": "slow",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 11,
+      "set": "from_ses2",
+      "band": "rhythm",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 11,
+      "set": "from_ses1",
+      "band": "slow",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 11,
+      "set": "from_ses1",
+      "band": "rhythm",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 11,
+      "set": "from_ses12",
+      "band": "slow",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 11,
+      "set": "from_ses12",
+      "band": "rhythm",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 23,
+      "set": "from_ses2",
+      "band": "slow",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 23,
+      "set": "from_ses2",
+      "band": "rhythm",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 23,
+      "set": "from_ses1",
+      "band": "slow",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 23,
+      "set": "from_ses1",
+      "band": "rhythm",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 23,
+      "set": "from_ses12",
+      "band": "slow",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     },
+     {
+      "subject": 23,
+      "set": "from_ses12",
+      "band": "rhythm",
+      "W_rel_diff": 0.0,
+      "Cxx_rel_diff": 0.0
+     }
+    ]
+   },
+   "seconds": 166.5
+  },
+  "d eye_removal=False equals plain band filtering": {
+   "passed": true,
+   "detail": "4 (recording, band) pairs: eye_removal=False is bit-identical to scipy sosfilt of the saved EEG with the band filter (zero initial state), no NaN: True",
+   "rows": [
+    {
+     "recording": "sub07_ses1_reaching_realMove",
+     "band": "slow",
+     "identical": true
+    },
+    {
+     "recording": "sub07_ses1_reaching_realMove",
+     "band": "rhythm",
+     "identical": true
+    },
+    {
+     "recording": "sub19_ses2_twist_MI",
+     "band": "slow",
+     "identical": true
+    },
+    {
+     "recording": "sub19_ses2_twist_MI",
+     "band": "rhythm",
+     "identical": true
+    }
+   ],
+   "seconds": 12.7
+  },
+  "e sub03: NaN only where the EOG is missing": {
+   "passed": true,
+   "detail": "sub03, 12 recordings x 2 bands: NaN rows == samples without EOG (and whole rows only; eye_clean_available == EOG present): True; recordings with missing EOG: 2 (917403 samples)",
+   "rows": [
+    {
+     "recording": "sub03_ses1_reaching_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_reaching_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_reaching_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 74613,
+     "nan_samples": 74613,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_reaching_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 74613,
+     "nan_samples": 74613,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_multigrasp_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_multigrasp_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_multigrasp_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_multigrasp_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_twist_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_twist_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_twist_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses1_twist_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_reaching_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_reaching_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_reaching_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 842790,
+     "nan_samples": 842790,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_reaching_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 842790,
+     "nan_samples": 842790,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_multigrasp_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_multigrasp_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_multigrasp_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_multigrasp_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_twist_realMove",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_twist_realMove",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_twist_MI",
+     "band": "slow",
+     "method": "C_120s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    },
+    {
+     "recording": "sub03_ses2_twist_MI",
+     "band": "rhythm",
+     "method": "D_300s",
+     "missing_eog_samples": 0,
+     "nan_samples": 0,
+     "passed": true
+    }
+   ],
+   "seconds": 264.3
+  },
+  "f session 3 refused without allow_test_session": {
+   "passed": true,
+   "detail": "load_eeg_clean('sub01_ses3_reaching_MI') without allow_test_session, both bands, with and without eye removal: raised ForbiddenSessionError 4/4; files opened during these calls: 0; audit hook refuses a session-3 path and a data/sealed path before opening: True (probe paths do not exist); allow_test_session=True is not used anywhere in this stage",
+   "rows": null,
+   "seconds": 0.0
+  },
+  "g existing stage 1 and stage 2 tests": {
+   "passed": true,
+   "detail": "stage 1: 14/14 passed; stage 2: 3/3 run passed, 5 not run (need session-3 files or data/sealed/): 1, 2, 3, 5, 8",
+   "rows": {
+    "stage1": {
+     "1 causality (full vs first 60 %)": {
+      "passed": true,
+      "detail": "sub23_ses2_multigrasp_realMove (T=379820, first 227892): EEG rel diff 0.0e+00, mask True, eye-cleaned rel diff 0.0e+00 (NaN pattern equal True), trial flags (90 trials) True, saved eeg.npy == float32(recomputed) True; sub12_ses1_twist_MI (T=541840, first 325104): EEG rel diff 0.0e+00, mask True, eye-cleaned rel diff 0.0e+00 (NaN pattern equal True), trial flags (56 trials) True, saved eeg.npy == float32(recomputed) True; sub03_ses1_reaching_MI (T=1002250, first 601350): EEG rel diff 0.0e+00, mask True, eye-cleaned rel diff 0.0e+00 (NaN pattern equal True), trial flags (155 trials) True, saved eeg.npy == float32(recomputed) True; sub03_ses2_reaching_MI (T=842790, first 505674): EEG rel diff 0.0e+00, mask True, eye-cleaned rel diff 0.0e+00 (NaN pattern equal True), trial flags (179 trials) True, saved eeg.npy == float32(recomputed) True",
+      "seconds": 49.8
+     },
+     "2 two runs give identical hashes": {
+      "passed": true,
+      "detail": "second, separate run recomputed 192 files: 0 sha256 mismatches, 0 missing, 0 extra (manifest 192 files)",
+      "seconds": 0.0
+     },
+     "3 trial rows in = out, original columns unchanged": {
+      "passed": true,
+      "detail": "36 recordings: rows in 6600, rows out 6600; all 21 original columns identical as text (order kept) in all recordings: True",
+      "seconds": 1.7
+     },
+     "4 mean over 61 channels is zero": {
+      "passed": true,
+      "detail": "float64 before saving, max |mean of 61 channels| / max |x|: 4.1e-17 over 36 recordings (recomputed in test 1: 4.3e-17); tolerance 1e-12. After float32 rounding (saved file, sub23_ses1_twist_realMove): max |mean| = 1.3e-06 uV",
+      "seconds": 0.2
+     },
+     "5 no NaN in saved EEG; missing EOG -> NaN only in eye-cleaned output": {
+      "passed": true,
+      "detail": "non-finite values in the 36 saved EEG files: 0; sub03_ses1_reaching_MI (hEOG_L valid to sample 9276807 at 2500 Hz): eye-cleaned NaN rows 74613 of 1002250, exactly where EOG is missing (incl. the 22-sample start edge): True; saved EEG finite; trials eye_clean_available False: 27/300 consistent True; sub03_ses2_reaching_MI (vEOG_U valid to sample 34 at 2500 Hz): eye-cleaned NaN rows 842790 of 842790, exactly where EOG is missing (incl. the 22-sample start edge): True; saved EEG finite; trials eye_clean_available False: 300/300 consistent True; all other recordings: eye_clean_available True for every trial",
+      "seconds": 31.5
+     },
+     "6 injected eye signal recovered": {
+      "passed": true,
+      "detail": "recovered weights: max error 0.702 % (H), 0.495 % (V) of max |true weight| (tolerance 1 %); cleaned vs true clean EEG max rel diff 0.033; missing H -> NaN and eye_clean_available False only there: True",
+      "seconds": 8.3
+     },
+     "7 no session-3 signal file opened": {
+      "passed": true,
+      "detail": "pipeline run opened 414 data files (72 signal.npy), session 3: 0; verify run: 0; these tests: 0; deliberate attempts refused before opening: [('load_eeg', True), ('open()', True), ('np.load EOG', True), ('eye_signals', True)]",
+      "seconds": 0.0
+     },
+     "to_250hz impulse": {
+      "passed": true,
+      "detail": "peak at m: True; y[m+j] == h[220-10j] exactly: True; support -22..22; off-grid impulse support exact: True",
+      "seconds": 0.0
+     },
+     "to_250hz step": {
+      "passed": true,
+      "detail": "max |y - cumulative taps| = 1.3e-15; before step exactly 0: True; after step |y-1| max 1.1e-16 (DC gain 1)",
+      "seconds": 0.0
+     },
+     "to_250hz gap / missing end": {
+      "passed": true,
+      "detail": "gap 37 samples -> NaN exactly where the window touches it (48 outputs): True; other outputs identical to the gap-free result: True; missing end -> 44 NaN (window + both 22-sample edges): True; 2-D == per column: True",
+      "seconds": 0.1
+     },
+     "to_250hz reproduces the EEG cache": {
+      "passed": true,
+      "detail": "sub01_ses1_reaching_realMove channels [1, 18, 60] from the original 2500 Hz file: max |to_250hz - cache| = 1.000000 x (cache resolution / 2), i.e. within the cache's own rounding",
+      "seconds": 3.5
+     },
+     "EEG loader vs np.load + scale": {
+      "passed": true,
+      "detail": "sub23_ses1_twist_realMove: load_eeg == np.load * scale_per_channel exactly: True; shape (264160, 60)",
+      "seconds": 0.4
+     },
+     "bad-channel rules fire on injected faults": {
+      "passed": true,
+      "detail": "unchanged recording: 0 failing channels; flat: C3 fails 'flat' True (rules fired ['flat', 'amplitude', 'correlation']; other channels failing []); amplitude: C3 fails 'amplitude' True (rules fired ['amplitude', 'spikes']; other channels failing []); correlation: C3 fails 'correlation' True (rules fired ['correlation']; other channels failing []); spikes: C3 fails 'spikes' True (rules fired ['spikes']; other channels failing []); decision rule on synthetic counts (bad = more than 6 of 12; one-session = more than 3 of 6 in exactly one session): True",
+      "seconds": 8.4
+     },
+     "spherical-spline repair (leave-one-out)": {
+      "passed": true,
+      "detail": "sub23_ses1_twist_realMove: leave-one-out r median 0.965 (min 0.8), lowest [('FC2', 0.75), ('FC6', 0.82), ('T8', 0.83)]; repair matrix for a test set C3+FC1: weights sum to 1 (incl. FCz), identity rows for good channels, bad channels not used as sources: True",
+      "seconds": 6.6
+     }
+    },
+    "stage2": {
+     "4 causality (full vs first 60 %), 10 random session 1-2 recordings": {
+      "passed": true,
+      "detail": "seed 20261223, tolerance 1e-09: sub14_ses1_multigrasp_realMove (T=545390, first 327234): EEG rel diff 0.0e+00, spike mask True, trial flags (89 trials) True, saved == float32(recomputed) True; sub16_ses2_twist_realMove (T=254850, first 152910): EEG rel diff 0.0e+00, spike mask True, trial flags (59 trials) True, saved == float32(recomputed) True; sub20_ses1_multigrasp_MI (T=388920, first 233352): EEG rel diff 0.0e+00, spike mask True, trial flags (89 trials) True, saved == float32(recomputed) True; sub21_ses1_twist_MI (T=292350, first 175410): EEG rel diff 0.0e+00, spike mask True, trial flags (53 trials) True, saved == float32(recomputed) True; sub21_ses1_twist_realMove (T=256540, first 153924): EEG rel diff 0.0e+00, spike mask True, trial flags (59 trials) True, saved == float32(recomputed) True; sub22_ses1_multigrasp_realMove (T=391260, first 234756): EEG rel diff 0.0e+00, spike mask True, trial flags (91 trials) True, saved == float32(recomputed) True; sub22_ses1_reaching_MI (T=838160, first 502896): EEG rel diff 0.0e+00, spike mask True, trial flags (179 trials) True, saved == float32(recomputed) True; sub23_ses1_reaching_realMove (T=841410, first 504846): EEG rel diff 0.0e+00, spike mask True, trial flags (179 trials) True, saved == float32(recomputed) True; sub23_ses2_twist_realMove (T=258950, first 155370): EEG rel diff 0.0e+00, spike mask True, trial flags (59 trials) True, saved == float32(recomputed) True; sub24_ses2_twist_realMove (T=260720, first 156432): EEG rel diff 0.0e+00, spike mask True, trial flags (59 trials) True, saved == float32(recomputed) True",
+      "seconds": 61.5
+     },
+     "6 pilot signals identical to stage 1": {
+      "passed": true,
+      "detail": "36 pilot recordings: 108/108 signal files (eeg, spike_mask, spike_logptp) byte-identical to stage 1 (sha256 vs the stage 1 manifest); trials.csv: all stage 1 columns identical, prep_in_settling the only addition, in 36/36; spike limits, repair matrix and bad-channel list identical for the 3 pilot subjects: True",
+      "seconds": 14.3
+     },
+     "7 settings from sessions 1-2 only, step settings unchanged": {
+      "passed": true,
+      "detail": "data files opened while learning settings, by session: only [1, 2] for all 25 subjects: True; 4 settings-phase runs, none opened another session: True; step sections ['input', 'reference', 'highpass', 'statistics', 'spikes', 'bad_channels', 'spline', 'eye'] equal to config.yaml: True; k = 6.0; inside the settings guard, opening a session-3 signal file is refused before it is opened: True",
+      "seconds": 0.0
+     }
+    },
+    "stage2_not_run": {
+     "1 450/450 recordings, all hashes match": "reads all session-3 files",
+     "2 trial rows in = out, original columns unchanged, prep_in_settling": "reads session-3 trials.csv",
+     "3 zero NaN in saved EEG": "scans session-3 signals (uses test 1's scan)",
+     "5 average reference zero": "reads session-3 signals",
+     "8 no eye weights / eye-cleaned EEG saved; sealed file written": "hashes the file in data/sealed/"
+    }
+   },
+   "seconds": 192.0
+  }
+ },
+ "opened": {
+  "data_files_opened": 2139,
+  "by_session": {
+   "1": 912,
+   "2": 735
+  },
+  "session3_or_sealed_opened": 0
+ },
+ "no_session3_or_sealed_opened": true,
+ "filter_delay_ms": {
+  "slow": {
+   "group_delay_ms_at_hz": {
+    "0.5": 140.2,
+    "1": 145.8,
+    "2": 180.6
+   },
+   "passband_hz": [
+    0.1,
+    3.0
+   ],
+   "group_delay_ms_passband_range": [
+    138.6,
+    207.5
+   ]
+  },
+  "rhythm": {
+   "group_delay_ms_at_hz": {
+    "10": 80.4,
+    "20": 32.0
+   },
+   "passband_hz": [
+    8.0,
+    30.0
+   ],
+   "group_delay_ms_passband_range": [
+    31.9,
+    124.6
+   ]
+  }
+ },
+ "seconds": 1523.8
+}

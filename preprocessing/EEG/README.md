@@ -7,6 +7,9 @@ All numbers are in `config.yaml`; its hash is stored with every output.
 Stage 2: all 25 subjects, steps 1-5 on all 450 recordings with the stage 1 settings unchanged (Part A), and a
 comparison of eye-removal methods on sessions 1-2 (Part B). See [Stage 2](#stage-2) below.
 
+Stage 3 (final): eye removal is computed when the EEG is loaded, with `eye_final.load_eeg_clean(recording, band)`:
+slow band (causal low-pass 3 Hz) with C_120s, 8-30 Hz with D_300s. See [Stage 3](#stage-3-final-eye-removal) below.
+
 > **In-sample r = 0 is not evidence.** Least-squares eye weights fitted on a session leave, by construction, zero
 > correlation between the cleaned EEG and H/V *on that same session*. That number says nothing about new data.
 > Only cross-session results (weights learned on one session, tested on the other) count; in-sample results are
@@ -145,3 +148,122 @@ slow wave keeps < 90 % (median, slow band) or variance increases in > 3 of 25 su
 lowest median frontal |r| (mean of V and H); within 0.02 of it the simpler method wins (order
 none < A < B < C_300s < C_120s < D_300s < D_120s). The rule's winner is a suggestion, not a final choice.
 In-sample results are in a separate table and are not evidence (see the note at the top).
+
+## Stage 3: final eye removal
+
+### Final methods
+
+| `band=` | band filter (causal, zero initial state) | eye removal | memory |
+|---|---|---|---|
+| `"slow"` | Butterworth low-pass 3 Hz, order 4 | C_120s: running weights for `[1, H, V]`, one set for all frequencies, on the broadband EEG; then the low-pass | 120 s |
+| `"rhythm"` | Butterworth band-pass 8-30 Hz, order 4 | D_300s: EEG and EOG band-passed first, running weights in the band | 300 s |
+
+How they were chosen (no labels, no decoding accuracy at any step):
+
+1. Stage 2 Part B selection rule (above, fixed before results): slow band C_120s, 8-30 Hz D_300s
+   ([eye_comparison.md](reports/stage2/eye_comparison.md)).
+2. Stage 3 safety test (`config_stage3.yaml` `safety.rule`, fixed before the run): at 10 % leak of the added signal
+   into V, the median subject must keep at least 90 % of it, in each direction; for 8-30 Hz both the 10 Hz and the
+   20 Hz burst must pass. If D_300s had failed, 8-30 Hz would use no eye removal; if C_120s had failed it would have
+   been kept and recorded as a limitation. **Both passed**, so both methods are final.
+
+Running weights: reset at the start of every recording. A session-1 recording starts from weights learned on
+session 2, a session-2 recording from session 1, a session-3 recording from sessions 1+2 together; never from its
+own session. The start is the least-squares weights of that data with information matrix N x its second moments
+of `[1, H, V]` (N = memory x 250 Hz). The output at time t uses only weights learned from earlier samples
+(weights change at 1 s window boundaries, because a spike window is known only when it ends). No update during
+spike windows, the high-pass settling, the EOG settling after a gap, the band settling (8-30 Hz) or missing EOG.
+Missing EOG gives NaN and `eye_clean_available = False`; it is never filled. The computation is the stage 2 Part B
+code (`eye_compare.py`), called unchanged.
+
+### Safety test (sessions 1-2, 25 subjects)
+
+Known signals were added at C3 of the steps 1-5 EEG, time-locked to the action cue, in both sessions: a 5 µV
+negative slow wave (2 s Hann; slow band) and 3 µV one-second bursts at 10 Hz and at 20 Hz (8-30 Hz band). The same
+signal was also added to V at 0, 5, 10 and 20 % (brain activity reaching the EOG electrodes). Each recording was
+processed with and without the added signals. Survival = projection of the cue-locked average of the difference at
+C3 on the same signal after band filtering only, so filter losses are not counted as eye-removal losses. 27,197
+trials (session 2) and 27,473 (session 1). Full table: [reports/stage3/safety_table.md](reports/stage3/safety_table.md).
+
+| signal, method | leak | 1->2 median | 1->2 worst | 2->1 median | 2->1 worst | sub03 1->2 / 2->1 | rule |
+|---|---|---|---|---|---|---|---|
+| slow wave, C_120s | 10 % | 100.0 | 99.4 (sub06) | 100.1 | 98.3 (sub17) | 99.9 / 100.2 | pass |
+| slow wave, C_120s | 20 % | 100.2 | 98.5 (sub06) | 100.3 | 98.5 (sub17) | 100.2 / 100.5 | |
+| 10 Hz burst, D_300s | 10 % | 100.0 | 98.5 (sub22) | 100.1 | 99.0 (sub18) | 99.8 / 99.9 | pass |
+| 10 Hz burst, D_300s | 20 % | 100.1 | 97.0 (sub22) | 100.2 | 97.9 (sub18) | 99.5 / 99.8 | |
+| 20 Hz burst, D_300s | 10 % | 100.0 | 98.5 (sub22) | 100.1 | 99.0 (sub18) | 99.8 / 99.9 | pass |
+| 20 Hz burst, D_300s | 20 % | 100.1 | 97.0 (sub22) | 100.2 | 97.8 (sub18) | 99.6 / 99.8 | |
+
+Direction 1->2 = session-1 starting weights on session-2 recordings. At 0 % leak the slow wave reproduces the Part B
+safety-wave survival of C_120s (max difference 3.7e-13 percentage points). Limits of the test: C3's weights on V are
+small, so a leak into V takes little away from C3 at any leak level; values above 100 % come from negative V
+weights. The test protects central channels; it says nothing about frontal channels, whose V weights are large.
+
+### Use
+
+```python
+import sys; sys.path.insert(0, "preprocessing/EEG")
+from eye_final import load_eeg_clean
+
+out = load_eeg_clean("sub05_ses1_reaching_MI", "slow")      # band "slow" or "rhythm"
+x = out.data                                                # float64 (T, 61) uV, channels out.channels
+use = out.eye_clean_available & out.settled                 # EOG present and every filter settled
+raw = load_eeg_clean("sub05_ses1_reaching_MI", "rhythm", eye_removal=False)   # band filter only
+```
+
+| field | meaning |
+|---|---|
+| `data` | float64 (T, 61) µV, eye-cleaned and band-filtered; NaN where the EOG is missing |
+| `channels`, `fs` | 61 channel names (60 recorded + FCz), 250.0 Hz |
+| `lookahead_ms` | 88.0: the only look-ahead in the data (the cache's 441-tap decimation FIR) |
+| `filter_delay_ms` | group delay of the band filter (below) |
+| `eye_clean_available` | bool (T,): EOG present; `None` when `eye_removal=False` |
+| `settled` | bool (T,): high-pass settled, EOG present and settled after a gap, band filter settled |
+| `method`, `start_weights_from` | `C_120s` / `D_300s` / `none`; sessions whose data gave the starting weights |
+
+Session 3 raises `ForbiddenSessionError` unless `allow_test_session=True` is passed. Do not pass it until every
+choice is frozen. Importing `eye_final` installs an audit hook that refuses any session-3 data file, except inside
+such an explicit call, and refuses any file in `data/sealed/` always. Every input is checked: the config hash, the
+stage 2 settings digest, the sha256 of the recording's files and of the starting weights. A call takes about
+10-20 s per recording and up to about 2 GB of memory (measured on a 57 min recording: slow 1.8 GB, rhythm 2.1 GB);
+nothing is written.
+
+### Filter delays (group delay, causal filters)
+
+| band | group delay |
+|---|---|
+| slow: low-pass 3 Hz, order 4 | 140 ms at 0.5 Hz, 146 ms at 1 Hz, 181 ms at 2 Hz; 139-208 ms over 0.1-3 Hz |
+| rhythm: band-pass 8-30 Hz, order 4 | 80 ms at 10 Hz, 32 ms at 20 Hz; 32-125 ms over 8-30 Hz |
+
+The band filters' settling after the start of each EOG run is 191 samples (slow, 0.76 s) and 79 samples
+(rhythm, 0.32 s); `settled` excludes it, along with the 8.2 s high-pass settling at the start of each recording.
+
+### Data location
+
+| what | where |
+|---|---|
+| steps 1-5 EEG (input, read-only) | `data/processed/eeg_v1_stage2/subNN/<recording>/eeg.npy` (stage 2 Part A) |
+| starting weights (sessions 1-2 only) | `data/processed/eeg_v1_stage3/subNN/start_weights.npz` + `start_weights.json` |
+| final methods, delays, hashes | `data/processed/eeg_v1_stage3/manifest.json` |
+| eye-cleaned EEG | not saved: computed by `load_eeg_clean` on every call |
+| safety test, tests | `preprocessing/EEG/reports/stage3/` (`safety_table.md`, `safety.json`, `safety/subNN.json`, `tests_stage3.md`) |
+
+### Run (from the repo root)
+
+```powershell
+.\.venv\Scripts\python.exe -I -u preprocessing\EEG\run_stage3.py safety [--subjects 1 2 ...]   # safety test
+.\.venv\Scripts\python.exe -I -u preprocessing\EEG\run_stage3.py safety-summary                # table + decision
+.\.venv\Scripts\python.exe -I -u preprocessing\EEG\run_stage3.py weights [--subjects 1 2 ...]  # starting weights
+.\.venv\Scripts\python.exe -I -u preprocessing\EEG\run_stage3.py manifest
+.\.venv\Scripts\python.exe -I -u preprocessing\EEG\tests\run_tests_stage3.py
+```
+
+Every phase refuses session 3 twice (eeg_io's guard and eye_final's hook), probes both refusals at the start and
+fails if any session-3 or `data/sealed/` file was opened. Stage 3 tests: see
+[reports/stage3/tests_stage3.md](reports/stage3/tests_stage3.md).
+
+### Line endings
+
+The files whose SHA-256 is recorded in saved results (stage 1-3 code, the converters) have their line endings fixed
+in the repo's `.gitattributes` (`text eol=lf`, or `eol=crlf` for `eye_compare.py` and `tools/convert_lossless.py`,
+matching the bytes they were hashed with), so a checkout cannot change their hashes.

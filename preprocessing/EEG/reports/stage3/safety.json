@@ -1,0 +1,274 @@
+{
+ "config_hash": "03792720b9005bf4cf224297d38a2449376e1bd053524a4460e609460322336d",
+ "code_sha256": {
+  "EEG/eye_final.py": "67470cd31d1990fe33fccd6632c8d29c21aefd9d890f5c3db6356df69424c782",
+  "EEG/run_stage3.py": "233074ebdada037bdabe44308f591a3d52fdcda0fd032d3fd5a9cd3f89f7df2c",
+  "EEG/eye_compare.py": "d6d2a014be12cfd921ef60c0e116f9703cf54f1202eca8ecc82b1bc7f59ff8af",
+  "EEG/stage2.py": "9f037abe9449d3a114e0492e25f8a77f36e0e39a0e5d66c19ae9fa57f20156e4"
+ },
+ "rule": {
+  "leak_fraction": 0.1,
+  "min_median_survival_pct": 90.0
+ },
+ "table": {
+  "slow_wave": {
+   "1->2": {
+    "0": {
+     "median": 99.77018931667057,
+     "worst": 99.28703623015772,
+     "worst_subject": "sub07",
+     "sub03": 99.5610719322829,
+     "n_subjects": 25
+    },
+    "0.05": {
+     "median": 99.85392760915629,
+     "worst": 99.52049253616708,
+     "worst_subject": "sub07",
+     "sub03": 99.72953868082188,
+     "n_subjects": 25
+    },
+    "0.1": {
+     "median": 99.9904046249908,
+     "worst": 99.42450298288671,
+     "worst_subject": "sub06",
+     "sub03": 99.89788952621811,
+     "n_subjects": 25
+    },
+    "0.2": {
+     "median": 100.24602976166354,
+     "worst": 98.52398544567266,
+     "worst_subject": "sub06",
+     "sub03": 100.23424164434435,
+     "n_subjects": 25
+    }
+   },
+   "2->1": {
+    "0": {
+     "median": 99.78891133096302,
+     "worst": 98.07673133692032,
+     "worst_subject": "sub14",
+     "sub03": 99.8377070651299,
+     "n_subjects": 25
+    },
+    "0.05": {
+     "median": 99.9341554979592,
+     "worst": 98.21245376642634,
+     "worst_subject": "sub14",
+     "sub03": 99.99985069048452,
+     "n_subjects": 25
+    },
+    "0.1": {
+     "median": 100.09045911060669,
+     "worst": 98.31169851973272,
+     "worst_subject": "sub17",
+     "sub03": 100.16183997284041,
+     "n_subjects": 25
+    },
+    "0.2": {
+     "median": 100.32940016177737,
+     "worst": 98.48600173663311,
+     "worst_subject": "sub17",
+     "sub03": 100.48535293056467,
+     "n_subjects": 25
+    }
+   }
+  },
+  "burst_10hz": {
+   "1->2": {
+    "0": {
+     "median": 99.99693674881608,
+     "worst": 99.98171367209947,
+     "worst_subject": "sub08",
+     "sub03": 99.99752331842886,
+     "n_subjects": 25
+    },
+    "0.05": {
+     "median": 100.03695875369864,
+     "worst": 99.24878407443298,
+     "worst_subject": "sub22",
+     "sub03": 99.89144557971878,
+     "n_subjects": 25
+    },
+    "0.1": {
+     "median": 100.03093280528813,
+     "worst": 98.49785348668253,
+     "worst_subject": "sub22",
+     "sub03": 99.77853536238948,
+     "n_subjects": 25
+    },
+    "0.2": {
+     "median": 100.06820225835341,
+     "worst": 96.99298211415969,
+     "worst_subject": "sub22",
+     "sub03": 99.53236289899507,
+     "n_subjects": 25
+    }
+   },
+   "2->1": {
+    "0": {
+     "median": 99.99875814570598,
+     "worst": 99.98694383491276,
+     "worst_subject": "sub10",
+     "sub03": 99.99853449436573,
+     "n_subjects": 25
+    },
+    "0.05": {
+     "median": 100.0567644581266,
+     "worst": 99.50342373691748,
+     "worst_subject": "sub18",
+     "sub03": 99.95806198494178,
+     "n_subjects": 25
+    },
+    "0.1": {
+     "median": 100.11728502905515,
+     "worst": 98.98355250450369,
+     "worst_subject": "sub18",
+     "sub03": 99.91141452936536,
+     "n_subjects": 25
+    },
+    "0.2": {
+     "median": 100.23044800208955,
+     "worst": 97.87824381083091,
+     "worst_subject": "sub18",
+     "sub03": 99.79964525393912,
+     "n_subjects": 25
+    }
+   }
+  },
+  "burst_20hz": {
+   "1->2": {
+    "0": {
+     "median": 100.00011907330355,
+     "worst": 99.99801143863247,
+     "worst_subject": "sub22",
+     "sub03": 99.99952877225685,
+     "n_subjects": 25
+    },
+    "0.05": {
+     "median": 100.03307744458604,
+     "worst": 99.2481089964628,
+     "worst_subject": "sub22",
+     "sub03": 99.90079619233516,
+     "n_subjects": 25
+    },
+    "0.1": {
+     "median": 100.04367813250286,
+     "worst": 98.49709837478233,
+     "worst_subject": "sub22",
+     "sub03": 99.79475755183506,
+     "n_subjects": 25
+    },
+    "0.2": {
+     "median": 100.07458898996543,
+     "worst": 96.99179223035614,
+     "worst_subject": "sub22",
+     "sub03": 99.56090271118786,
+     "n_subjects": 25
+    }
+   },
+   "2->1": {
+    "0": {
+     "median": 100.00005495317531,
+     "worst": 99.99682221128715,
+     "worst_subject": "sub22",
+     "sub03": 100.00053257852886,
+     "n_subjects": 25
+    },
+    "0.05": {
+     "median": 100.06233074087838,
+     "worst": 99.49509052577379,
+     "worst_subject": "sub18",
+     "sub03": 99.95762069960317,
+     "n_subjects": 25
+    },
+    "0.1": {
+     "median": 100.12249944192266,
+     "worst": 98.96703319956399,
+     "worst_subject": "sub18",
+     "sub03": 99.90809947578464,
+     "n_subjects": 25
+    },
+    "0.2": {
+     "median": 100.23439406835706,
+     "worst": 97.84172681180145,
+     "worst_subject": "sub18",
+     "sub03": 99.78928588373452,
+     "n_subjects": 25
+    }
+   }
+  }
+ },
+ "decision": {
+  "slow": {
+   "tested_method": "C_120s",
+   "passed": true,
+   "method": "C_120s",
+   "medians_at_rule_leak": {
+    "slow_wave 1->2": 99.9904046249908,
+    "slow_wave 2->1": 100.09045911060669
+   },
+   "limitation": false
+  },
+  "rhythm": {
+   "tested_method": "D_300s",
+   "passed": true,
+   "method": "D_300s",
+   "medians_at_rule_leak": {
+    "burst_10hz 1->2": 100.03093280528813,
+    "burst_10hz 2->1": 100.11728502905515,
+    "burst_20hz 1->2": 100.04367813250286,
+    "burst_20hz 2->1": 100.12249944192266
+   },
+   "limitation": false
+  }
+ },
+ "filter_only_peak_pct_median": {
+  "slow_wave": {
+   "1->2": 100.000431685361,
+   "2->1": 100.000431685361
+  },
+  "burst_10hz": {
+   "1->2": 100.20685958214564,
+   "2->1": 100.20685958214564
+  },
+  "burst_20hz": {
+   "1->2": 103.11229937859527,
+   "2->1": 103.11229937859527
+  }
+ },
+ "trials_total": {
+  "1->2": 27197,
+  "2->1": 27473
+ },
+ "part_b_check": {
+  "n": 50,
+  "max_abs_diff_pct": 3.694822225952521e-13
+ },
+ "subject_files_sha256": {
+  "sub01.json": "ed755fb4bb0d6044175a4f0df098fe87621a3b8cd34c4c957199b0adcca463ce",
+  "sub02.json": "97ec88780e8c0136583078ae9cd0b39ef578c55207352e664245b687a73eb51a",
+  "sub03.json": "731f3bbfcdc85aa2f28c6921b2d33414e8de6c64e7dba5a486b9b71b96a19698",
+  "sub04.json": "93445ddfb16a7ef5fa7af3501d5238e34aa30369297d79b23f6595e059c71637",
+  "sub05.json": "34d6d479909d4c3064fd945b68be5ccac708d24e05367419f7e70b286a9b21f8",
+  "sub06.json": "99b8c623d5bfea0503c1d114fb41b56e8df26dcdc7d66cce962b4f0e51040aef",
+  "sub07.json": "054c424c74bd17d16e229daf07c5a01eb00abc740237396301924a6df4819c12",
+  "sub08.json": "5cf61826dc9de115ad81ab9a793972ed1c3af3214a1d07805e5c7d14d9ca080a",
+  "sub09.json": "1c4a60bfc2b1f6f0bf3f977d45af9acd2ead6ca7219ae0f533ca4c4cfa88f31d",
+  "sub10.json": "6d268f780653eec61504c1ed90f744fd47817adbf677683166afeff1435903be",
+  "sub11.json": "05beab21d1225fd9a83580d495d32db599a657d92b506a59a4aa727fa928c39c",
+  "sub12.json": "3758ab9e667a7fca0dc67b25ae291b6c2b399476d386c86691e4c799c64e2cc0",
+  "sub13.json": "fec6450debfb23454e71586bd0a4e389b03cbc46a6f7bb7ea5535f2db7f6e73a",
+  "sub14.json": "5591920245fd5abe5cec4005b593441c0b02eeb3890d89224c70d7de68064f3d",
+  "sub15.json": "cf7988c9270babf39abc9419ee36befbcdb1553a78079e631021bf7c1f9fd6c4",
+  "sub16.json": "fadc290eb4539f1d641119439f581a2bd8486cc360e14eaf028f44e7f7ba5807",
+  "sub17.json": "cba76d01f597645e798eddc7d0d4bbd785cb01d7d82aaeebfe4ac006188205bb",
+  "sub18.json": "3122f99a19919bf056b83bc5f1d3f4630bd4101f7864684b6ae6269f2d5c8406",
+  "sub19.json": "87333fc5c07678ad55c3626b884593b74ba2d595997fef7bd9964ae86fc934e9",
+  "sub20.json": "4267174fdcdc98501b4fae7aa7dcce00d07d8d76800049f07cebc74ca16830c0",
+  "sub21.json": "26a1eaf25fe22a799c3913858d272c173c04f1d3497969592ce309d4c32ae6a4",
+  "sub22.json": "533f621730cf56cb490a16df021b80394904f80193d49263b07b21ee5498bf4e",
+  "sub23.json": "0901fda8726cca651da9ad0a8fdb721445e74edc3ca2d47832e74a0aaeb40da3",
+  "sub24.json": "a9d05a0001d6ccec2e3fcc55c38ae7465da22210a1f1208c3b38a97e4cb7f918",
+  "sub25.json": "47699b60c67e0da92de8e76013cf479b1313cd88bfb44684636bd95a0b110c4d"
+ }
+}
