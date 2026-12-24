@@ -1,0 +1,122 @@
+# EEG preprocessing v1. Every number used by preprocessing/EEG is in this file.
+# config_hash (stored with every output) = sha256 of this file's parsed content as canonical JSON
+# (keys sorted), so comments and layout do not change it.
+version: eeg_v1
+
+paths:                                  # relative to the repository root
+  eeg_cache: data/cache/eeg_250hz
+  eog_cache: data/cache/eog_2500hz
+  tables_root: "."                      # tools/load_data.load_tables(root): repo layout
+  output: data/processed/eeg_v1
+  reports: preprocessing/EEG/reports
+
+run:
+  subjects: [23, 12, 3]                 # stage 1 pilot
+  sessions: [1, 2]                      # recordings processed and saved in this stage
+  tasks: [reaching, multigrasp, twist]
+  conditions: [realMove, MI]
+  settings_sessions: [1, 2]             # subject settings (spike limits, bad channels, eye weights) come only from these
+  forbidden_sessions: [3]               # their signal files must never be opened (checked + audit hook)
+  expected_recordings_per_subject: 12
+
+input:
+  fs_eeg: 250.0
+  fs_eog: 2500.0
+  eeg_dtype: int16
+  eeg_channels: [Fp1, AF7, AF3, AFz, F7, F5, F3, F1, Fz, FT7, FC5, FC3, FC1, T7, C5, C3, C1, Cz, TP7, CP5,
+                 CP3, CP1, CPz, P7, P5, P3, P1, Pz, PO7, PO3, POz, Fp2, AF4, AF8, F2, F4, F6, F8, FC2, FC4,
+                 FC6, FT8, C2, C4, C6, T8, CP2, CP4, CP6, TP8, P2, P4, P6, P8, PO4, PO8, O1, Oz, O2, Iz]
+  eog_channels: [hEOG_L, hEOG_R, vEOG_U, vEOG_D]
+  expected_lookahead_ms: 88.0           # checked against to_250hz.LOOKAHEAD_MS (441-tap FIR, 220 samples at 2500 Hz)
+  verify_signal_sha256: true            # EEG signal.npy against info.json before use
+
+reference:
+  channel: FCz                          # recording reference (Jeong et al. 2020; not among the 60 channels)
+  bbci_angles_deg: [0.0, 22.5]          # BBCI calc_pos_ext_10_10 angles (a, b) of FCz; pos = (sin a cos b, sin b, cos a cos b)
+  output_position: last                 # FCz is appended as channel 61
+
+highpass:                               # step 2
+  order: 2
+  cutoff_hz: 0.1
+  init: first_sample                    # zi = sosfilt_zi(sos) * x[0]
+  settling_tolerance: 0.01              # settling time: |step response| stays below 1 %
+  settling_search_s: 120.0
+
+statistics:
+  kept_segment_only: true               # subject statistics use only the KEPT segment (repo rule) minus settling
+
+spikes:                                 # step 3
+  window_s: 1.0                         # non-overlapping windows from sample 0; the last, partial window is masked but never used in statistics
+  k: 6.0
+  k_report: [5.0, 6.0, 8.0]
+  mad_to_sd: 1.4826
+  ptp_floor_uv: 0.001                   # log10(max(ptp, floor)); avoids log(0) for a flat window
+  prep_period_s: [-3.0, 0.0]            # relative to the action cue
+  action_period_s: [0.0, 4.0]
+  large_veog_percentile: 90.0           # large vertical eye deflection: V window peak-to-peak above this percentile of
+                                        # the subject's usable windows (V is ~0.1-8 Hz dominated, median window ptp
+                                        # ~300-500 uV in the pilot, so a fixed uV threshold is not comparable across subjects)
+
+bad_channels:                           # step 4
+  neighbour_max_angle_deg: 30.0         # neighbours: other channels within this angle on the unit sphere
+  near_reference_max_angle_deg: 30.0    # channels within this angle of FCz are exempt from the "too small" amplitude rule
+  flat_sd_uv: 0.5                       # almost no signal: median 1 s window SD below this
+  amp_ratio_high: 3.0                   # amplitude far from neighbours: channel / median(neighbours) above this ...
+  amp_ratio_low: 0.25                   # ... or below this (not applied near the reference)
+  corr_band: {kind: bandpass, hz: [1.0, 40.0], order: 4}
+  corr_min: 0.4                         # low correlation: max |r| with any neighbour below this
+  spike_window_fraction: 0.05           # spikes in many windows: fraction of usable windows flagged (k) above this
+  fail_fraction: 0.5                    # bad: fails a rule in more than this fraction of the subject's settings recordings
+  report_if_more_than: 6
+  min_usable_s: 60.0                    # fewer usable seconds in a recording = unexpected input
+
+spline:                                 # spherical-spline repair (Perrin et al. 1989)
+  stiffness: 4
+  n_legendre_terms: 7
+  alpha: 1.0e-5                         # regularisation added to the diagonal of G
+  reference_as_source: true             # FCz (identically 0 before re-referencing) is a known source point
+
+eye:                                    # step 6
+  frontal_channels: [Fp1, AF7, AF3, AFz, Fp2, AF4, AF8]
+  variance_channels: [C3, Cz, C4]
+  bands:
+    below_3hz: {kind: lowpass, hz: 3.0, order: 4}
+    8_30hz: {kind: bandpass, hz: [8.0, 30.0], order: 4}
+  band_settling_tolerance: 0.01
+
+figures:                                # preprocessing/EEG/make_figures.py (sessions 1-2 only)
+  example_recording: sub23_ses1_reaching_realMove
+  example_window_s: 20.0
+  example_step_s: 5.0                   # candidate 20 s windows start every 5 s after settling, inside the KEPT segment
+  example_min_blinks: 3
+  example_channels: [Fp1, Fp2, Fz, FC1, C3, Cz, C4, Oz]
+  example_offset_uv: 150.0
+  blink_prominence_uv: 200.0            # V peak prominence for a blink (figures only)
+  blink_min_distance_s: 0.5
+  blink_epoch_s: [-0.5, 1.0]
+  blink_channels: [Fp1, Fp2]
+  psd_recording: ses1_reaching_realMove # one recording per pilot subject
+  psd_segment_s: 4.0                    # Welch segment length (50 % overlap, Hann)
+  psd_groups: {central: [C3, Cz, C4], frontal: [Fp1, Fp2]}
+  psd_fmin_hz: 0.1
+  psd_fmax_hz: 100.0
+  dpi: 150
+
+tests:
+  causality_fraction: 0.6
+  causality_rel_tol: 1.0e-9
+  car_rel_tol: 1.0e-12                  # |mean over 61 channels| / max |x|
+  injected:
+    seed: 20261223
+    n_samples: 250000
+    weights_rel_tol: 0.01
+  rule_check:                           # additional test: each bad-channel rule fires on an injected fault
+    recording: sub23_ses1_twist_realMove
+    channel: C3
+    flat_sd_uv: 0.1                     # channel replaced by noise of this SD
+    loud_factor: 5.0                    # channel multiplied by this
+    spike_uv: 500.0                     # 20 ms pulses of this height ...
+    spike_window_fraction: 0.1          # ... in this fraction of the windows
+  spline_check:                         # additional test: leave-one-out spline reconstruction of every channel
+    recording: sub23_ses1_twist_realMove
+    min_median_r: 0.8

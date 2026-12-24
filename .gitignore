@@ -11,3 +11,22 @@ __pycache__/
 .claude/settings.local.json
 .env
 reports/emg_condition_check_trials.csv
+
+# added 2026-12-24 (data/, .venv/, __pycache__/, *.pyc, .ipynb_checkpoints/, .env and *.mat were already listed above)
+.pytest_cache/
+# run logs
+*.log
+# temporary files (*.partial: the pipelines' atomic-write temporaries)
+*.tmp
+*.temp
+*.partial
+*.swp
+*~
+# env files
+.env.*
+*.env
+# arrays
+*.npy
+*.npz
+# sealed session-3 file: its seal-phase write location (the file itself lives in data/sealed/)
+reports/session3_channel_quality_SEALED.csv
