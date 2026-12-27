@@ -1,0 +1,17 @@
+recording_id,subject,session,task,condition,disposition,n_trials,n_valid,n_invalid,n_review,elapsed_s,detail
+eeg_250hz,unknown,unknown,unknown,unknown,EEG_ONLY_NO_EOG,,,,,,"Array shape (1000, 60) appears to be 60-channel EEG cache with no EOG electrodes"
+fault_duplicate_ids,sub01,ses1,reaching,realMove,DUPLICATE,,,,,,"Lower-rate logical duplicate for ('sub01', 'ses1', 'reaching', 'realMove') of /Users/shreyakhosla/.gemini/antigravity/scratch/exo_eog_project/synthetic_fixtures/sub01_ses1_reaching_realMove_2500hz.npz"
+fault_missing_baseline,sub01,ses1,reaching,realMove,DUPLICATE,,,,,,Exact SHA-256 duplicate of /Users/shreyakhosla/.gemini/antigravity/scratch/exo_eog_project/synthetic_fixtures/faults/fault_duplicate_ids.npz
+fault_nan_clip_flat,sub01,ses1,reaching,realMove,DUPLICATE,,,,,,"Logical duplicate for ('sub01', 'ses1', 'reaching', 'realMove') of /Users/shreyakhosla/.gemini/antigravity/scratch/exo_eog_project/synthetic_fixtures/faults/fault_duplicate_ids.npz"
+fault_truncated_final,sub01,ses1,reaching,realMove,DUPLICATE,,,,,,Exact SHA-256 duplicate of /Users/shreyakhosla/.gemini/antigravity/scratch/exo_eog_project/synthetic_fixtures/faults/fault_duplicate_ids.npz
+sub01_ses1_reaching_motorImagery,sub01,ses1,reaching,motorImagery,EXCLUDED_CONDITION,,,,,,Condition 'motorImagery' != 'realMove'
+sub01_ses1_reaching_realMove_250hz,sub01,ses1,reaching,realMove,DUPLICATE,,,,,,Exact SHA-256 duplicate of /Users/shreyakhosla/.gemini/antigravity/scratch/exo_eog_project/synthetic_fixtures/faults/fault_duplicate_ids.npz
+epoch_only,sub01,ses1,reaching,realMove,EPOCH_ONLY,,,,,,"Epoch-only array shape (10, 4, 1000) lacks continuous rest/context for full pipeline"
+sub01_ses1_multigrasp_realMove_2500hz,sub01,ses1,multigrasp,realMove,PROCESSED_OK,15,10,5,15,0.219,Synthetic fixture
+sub01_ses1_multigrasp_realMove_2500hz_ground_truth,sub01,ses1,multigrasp,realMove,MISSING_EOG_CHANNELS,,,,,,No channel labels available
+sub01_ses1_reaching_realMove_2500hz,sub01,ses1,reaching,realMove,PROCESSED_OK,15,10,5,15,0.214,Synthetic fixture
+sub01_ses1_reaching_realMove_2500hz_ground_truth,sub01,ses1,reaching,realMove,MISSING_EOG_CHANNELS,,,,,,No channel labels available
+sub01_ses1_reaching_realMove_250hz,sub01,ses1,reaching,realMove,DUPLICATE,,,,,,Exact SHA-256 duplicate of /Users/shreyakhosla/.gemini/antigravity/scratch/exo_eog_project/synthetic_fixtures/faults/fault_duplicate_ids.npz
+sub01_ses1_reaching_realMove_250hz_ground_truth,sub01,ses1,reaching,realMove,MISSING_EOG_CHANNELS,,,,,,No channel labels available
+sub01_ses1_twist_realMove_2500hz,sub01,ses1,twist,realMove,PROCESSED_OK,15,10,5,15,0.220,Synthetic fixture
+sub01_ses1_twist_realMove_2500hz_ground_truth,sub01,ses1,twist,realMove,MISSING_EOG_CHANNELS,,,,,,No channel labels available

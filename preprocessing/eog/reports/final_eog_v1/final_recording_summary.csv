@@ -1,0 +1,5 @@
+recording_id,subject,session,task,original_shape,total_trials,PASS,REVIEW,FAIL,strict_pass_pct,non_rejected_pct,plateau_runs,plateau_trials,deriv_spike_trials,ringing_trials,moving_rms_trials,blink_candidates,blink_occ_pct,elapsed_s,verify_status,verify_max_err_uv
+sub12_ses1_multigrasp_realMove,sub12,ses1,multigrasp,"[5273200, 4]",150,85,58,7,56.67,95.33,10,6,5,5,38,393,5.15,3.346,PASS,0.0
+sub23_ses1_multigrasp_realMove,sub23,ses1,multigrasp,"[3833100, 4]",150,123,26,1,82.0,99.33,0,0,0,1,16,969,16.11,2.547,PASS,0.0
+sub23_ses1_reaching_realMove,sub23,ses1,reaching,"[8414100, 4]",300,249,51,0,83.0,100.0,0,0,0,0,37,2044,15.56,5.226,PASS,0.0
+sub23_ses1_twist_realMove,sub23,ses1,twist,"[2641600, 4]",100,92,7,1,92.0,99.0,0,0,0,0,4,629,15.11,1.749,PASS,0.0

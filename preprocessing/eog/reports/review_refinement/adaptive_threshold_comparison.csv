@@ -1,0 +1,10 @@
+detector,label,scope,example_threshold,trials_flagged_total,pct_of_700,sub23_flagged,sub12_flagged
+fixed_500uv,Fixed 500 uV,Global fixed,500.0,139,19.86,72,67
+global_mad_k8,Global MAD k=8,Global robust,627.5,204,29.14,119,85
+global_iqr_3x,Global IQR 3x fence,Global robust,440.0,381,54.43,271,110
+subject_adaptive_mad_k6,Subject MAD k=6,Per-subject robust,346.5,454,64.86,436,18
+channel_adaptive_mad_k8,Channel MAD k=8 (prev.),Per-channel unipolar,per-channel,223,31.86,213,10
+deriv_spike_50k,1st-Deriv Spike (2500 Hz),Per-channel discontinuity,50000.0,5,0.71,0,5
+moving_rms_mad_k8,Moving 1s RMS MAD k=8,Per-channel linear RMS,per-channel,95,13.57,57,38
+moving_logvar_mad_k8,Moving 1s log10(var) k=8,Per-channel log var,per-channel,0,0.0,0,0
+ceiling_plateau,Ceiling Plateau >=0.25s,Per-channel saturation,2000.0,0,0.0,0,0

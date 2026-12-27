@@ -1,0 +1,15 @@
+{
+  "pipeline_version": "EOG_PREPROCESSING_V2.0",
+  "generated_utc": "2026-12-27T16:48:05.370907+00:00",
+  "config_hash": "26cbc7388b6d5dc0e894c66bf207429bed1aa8bf10d48807c70bc6f66dc70590",
+  "discovery": {
+    "me_dir_exists": true,
+    "mi_dir_exists": false,
+    "me_count": 4,
+    "mi_count": 0,
+    "missing_paths": [
+      "/Users/shreyakhosla/Desktop/study stuff/exo/EOG_Project/real_data/MI"
+    ]
+  },
+  "elapsed_total_s": 17.183
+}

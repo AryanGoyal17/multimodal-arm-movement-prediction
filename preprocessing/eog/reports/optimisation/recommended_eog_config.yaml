@@ -1,0 +1,43 @@
+# CANDIDATE RECOMMENDED CONFIGURATION (DO NOT OVERWRITE configs/eog.yaml UNTIL APPROVED)
+# Selected from optimisation experiments on 4 real ME recordings (700 trials):
+#   - baseline_v1 (med_1.0s, k=4.0, clean>=0.80):         581/700 (83.00%)
+#   - adaptive_clean_rest (1.0s, k=4.0, clean>=0.80):     671/700 (95.86%, +90 trials, identical common-set quality)
+#   - Alternative 'none' (0.1-30 Hz bandpass only):       698/700 (99.71%, lowest |epoch_median|=30.37 uV)
+condition: realMove
+source:
+  units: null
+  electrode_map: null
+  marker_schema: null
+  time_origin: null
+channels: [HEOG, VEOG]
+filter:
+  order: 4
+  low_hz: 0.1
+  high_hz: 30.0
+  padtype: odd
+  notch: false
+baseline:
+  window_s_relative_to_cue: [-1.0, 0.0]
+  min_clean_fraction: 0.8
+  missing: flag
+  # Proposed experimental extension (requires approval before modifying configs/eog.yaml schema):
+  # method: adaptive_clean_rest  # or 'none' (see PREPROCESSING_OPTIMISATION.md)
+blink:
+  k: 4.0
+  min_width_s: 0.06
+  max_width_s: 0.60
+  min_distance_s: 0.20
+  margin_s: 0.05
+resample:
+  target_hz: 250
+  kaiser_beta: 5.0
+epoch:
+  tmin_s: 0.0
+  tmax_s: 4.0
+qc:
+  flat_s: 1.0
+  outlier_k: 8.0
+  review_fraction: 0.15
+scaling:
+  enabled: false
+  training_manifest: null
