@@ -1,0 +1,119 @@
+{
+  "pipeline_version": "EOG_PREPROCESSING_V1.0",
+  "frozen_at_utc": "2026-12-26T09:50:30.082198+00:00",
+  "config_path": "configs/eog_final_v1.yaml",
+  "config_hash": "7680109cf29ddf698b2fe9f84e3547d4810a261f1a079bef1ed073809348b06e",
+  "source_code_hashes": {
+    "src/exo_eog/__init__.py": "a6f34f0277edda57e8f4b9d437c47263bb6449197d98b5a68952c8d24719c411",
+    "src/exo_eog/cli.py": "67d51de82f890e5011dc339b3e67e7022f3a9e7aa29507d51b73ce23a42145ad",
+    "src/exo_eog/config.py": "668240899f523c24eece8a91093e9870e22478d0404664f475de1ed72a74a7fb",
+    "src/exo_eog/events.py": "3156cbc998d705b8b09f23b2956abaab99176b6ad476d0f61d8691b101f5beaf",
+    "src/exo_eog/export.py": "95c789e423fec6b4d2a0e8d3907300b1fa8855d5bfc8c5c361401ae0deb0af99",
+    "src/exo_eog/io_eog.py": "e1458530905eec832e4f06eb6454452655b3b62d2090f99037714a784abfd4e4",
+    "src/exo_eog/optimisation.py": "3e2078c6ca2441b69570800bbc402f8c0845c27eff1817e2b3c47114d264758c",
+    "src/exo_eog/pipeline.py": "142718f56037c404d981e0bb216a9e14aa27e8659b3621786c3a68f1e5a4c0b7",
+    "src/exo_eog/plotting.py": "b7317fbe70b7ee400a6b39761076c904d81dd0c9cc39b3177ed777191a5eaf31",
+    "src/exo_eog/qc_refinement.py": "5904ec2347f817f614b04b41b8dbd3c4391a418b4c3810ba23121bb89aa638dc",
+    "src/exo_eog/quality.py": "6c5a3f4b302126ffdcf2d37ae2f9ed0da178f3eb1796484def7b4369119c76a0",
+    "src/exo_eog/scaling.py": "64d3e4493281aea1df7b4d032c1a978e931f2449dd779bbe37a1fb2d18d273dc",
+    "src/exo_eog/signal.py": "142d177d31331da790ef1bc3c512f25dd3493722e829de94b532559f2ccc767b",
+    "src/exo_eog/synthetic.py": "75ba92e3caff1f31e66e3abf435b56173bb216ec94d2fbc76825fa2b9db29f87",
+    "src/exo_eog/validation.py": "1bd7b871914600a0b747122da55cea779aa8f9cdfe382cc1d63662b3ae42e408",
+    "scripts/run_final_eog.py": "9c058182d9b13a182119aea2a6366f2fcee22fdeaae81c5470cdca5193b8ef51"
+  },
+  "package_versions": {
+    "exo_eog": "0.1.0",
+    "python": "3.14.6",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3",
+    "yaml": "6.0.3"
+  },
+  "dataset_coverage": {
+    "dataset": "Jeong et al. (2020), GigaDB 100788 (partial cache: 4 ME recordings)",
+    "recordings": 4,
+    "total_trials": 700,
+    "PASS": 549,
+    "REVIEW": 7,
+    "FAIL": 9,
+    "strict_pass_pct": 78.43,
+    "non_rejected_pct": 98.71
+  },
+  "independent_verification": [
+    {
+      "status": "PASS",
+      "raw_sha256_match": true,
+      "ids_match": true,
+      "checked_trial_indices": [
+        0,
+        78,
+        149
+      ],
+      "max_abs_err_uv": 0.0,
+      "n_trials": 150,
+      "recording_id": "sub12_ses1_multigrasp_realMove"
+    },
+    {
+      "status": "PASS",
+      "raw_sha256_match": true,
+      "ids_match": true,
+      "checked_trial_indices": [
+        0,
+        74,
+        148
+      ],
+      "max_abs_err_uv": 0.0,
+      "n_trials": 150,
+      "recording_id": "sub23_ses1_multigrasp_realMove"
+    },
+    {
+      "status": "PASS",
+      "raw_sha256_match": true,
+      "ids_match": true,
+      "checked_trial_indices": [
+        0,
+        150,
+        299
+      ],
+      "max_abs_err_uv": 0.0,
+      "n_trials": 300,
+      "recording_id": "sub23_ses1_reaching_realMove"
+    },
+    {
+      "status": "PASS",
+      "raw_sha256_match": true,
+      "ids_match": true,
+      "checked_trial_indices": [
+        0,
+        49,
+        98
+      ],
+      "max_abs_err_uv": 0.0,
+      "n_trials": 100,
+      "recording_id": "sub23_ses1_twist_realMove"
+    }
+  ],
+  "output_checksums": {
+    "sub12_ses1_multigrasp_realMove": {
+      "epochs.npz": "1caaffe996ca6b465e07ecf6179545a2ee4a3f0a212bdacadd1a2a932b32eea0",
+      "trials.csv": "d0fe3d464c012f50bedc68c9f22a31f2695d659daf0a46cd1a4c6607481870cb",
+      "metadata.json": "8511c1f6042c1f7e5710f44c8a83a4c31f14128e1603d56d75325e93264c5873"
+    },
+    "sub23_ses1_multigrasp_realMove": {
+      "epochs.npz": "3693cd7c8374b2a7b8a3ebd586290bb61a8282696e0a5d8f96d82f0124575ba3",
+      "trials.csv": "49f965351d2d1a4a3c089b06539120c348b149a75dbeee17c80689dbde316cb2",
+      "metadata.json": "660f70804ad954b85135accb82215a4ffb3de7a1af47271750c27955fe9d6b3d"
+    },
+    "sub23_ses1_reaching_realMove": {
+      "epochs.npz": "9487fafd6c0c013542e085792a3be294d9487a01313e7c5e55525a167091ad9f",
+      "trials.csv": "bca551d3bf8125c778f99deeb098ec834246fd818df250749433b93ec63e349a",
+      "metadata.json": "8f618d2635e3af67a3dfb564996247300dd9230fb9d45355780519bb5d817082"
+    },
+    "sub23_ses1_twist_realMove": {
+      "epochs.npz": "271b6a0291c812de84bfa39b06b69b03d0e07a286a5027ebe1c6f9e4d34d8914",
+      "trials.csv": "ee26d36f30581389488bb7499d7b1816636e6fc73ddd8c13c1790b670d29e74c",
+      "metadata.json": "71a8e14ed18bc72e8968d37b4c59f849883eeaf5cf206f9fd4437a6a3fbde076"
+    }
+  },
+  "total_elapsed_s": 15.334
+}

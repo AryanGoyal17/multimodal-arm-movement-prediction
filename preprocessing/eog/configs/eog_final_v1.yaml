@@ -1,0 +1,73 @@
+# EOG_PREPROCESSING_V1.0 — Frozen Final Configuration
+# Preserves configs/eog.yaml (baseline_v1) and all earlier experimental configs untouched.
+pipeline_version: EOG_PREPROCESSING_V1.0
+condition: realMove
+source:
+  format: bbci_lossless_v1
+  units: uV  # BBCI convention (unstated in header; corroborated physiologically)
+  electrode_map:
+    EOG1: hEOG_L
+    EOG2: vEOG_U
+    EOG3: vEOG_D
+    EOG4: hEOG_R
+  bipolar_formula:
+    HEOG: "hEOG_L - hEOG_R"
+    VEOG: "vEOG_U - vEOG_D"
+  marker_schema:
+    time_unit: sample
+    index_base: 1
+    marker_role: execution_onset
+  time_origin: 0.0
+channels: [HEOG, VEOG]
+filter:
+  type: butterworth_bandpass_sos_zero_phase
+  order: 4
+  low_hz: 0.1
+  high_hz: 30.0
+  padtype: odd
+  notch: false
+  guard_method: max(symmetric_99.9pct_impulse_radius, 1pct_unit_step_settling)
+  impulse_ringing_radius_s: 1.755
+baseline:
+  method: none  # No additional baseline subtraction after 0.1-30 Hz zero-phase SOS filtering
+blink:
+  method: adaptive_mad_find_peaks
+  k: 4.0
+  min_width_s: 0.06
+  max_width_s: 0.60
+  min_distance_s: 0.20
+  margin_s: 0.05
+  interpolate: false
+artifact_qc:
+  deriv_spike_k: 10.0
+  deriv_spike_min_uv_s: 50000.0
+  deriv_spike_dilation_s: 0.05
+  ringing_radius_s: 1.755
+  moving_rms_window_s: 1.0
+  moving_rms_mad_k: 8.0
+  plateau_min_duration_s: 0.25
+  plateau_min_abs_uv: 2000.0
+  plateau_max_deriv_uv_s: 500.0  # >1 int16 LSB @ 2500 Hz (0.112*2500=280 uV/s); catches flat ceilings
+  plateau_max_window_std_uv: 25.0
+  hf_power_ratio_max_20_30hz: 0.05
+  baseline_slope_max_uv_s: 100.0
+  physiological_amp_max_uv: 1000.0
+  physiological_deriv_max_uv_s: 30000.0
+  physiological_width_s: [0.06, 0.45]
+  severe_pop_amp_fail_uv: 1500.0
+  severe_pop_deriv_fail_uv_s: 100000.0
+resample:
+  method: resample_poly_kaiser
+  target_hz: 250
+  kaiser_beta: 5.0
+epoch:
+  tmin_s: 0.0
+  tmax_s: 4.0
+  n_samples: 1000
+qc:
+  flat_s: 1.0
+  outlier_k: 8.0
+  review_fraction: 0.15
+scaling:
+  enabled: false
+  training_manifest: null

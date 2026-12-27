@@ -1,0 +1,98 @@
+{
+  "pipeline_version": "EOG_PREPROCESSING_V1.0",
+  "recording_id": "sub23_ses1_multigrasp_realMove",
+  "subject": "sub23",
+  "session": "ses1",
+  "task": "multigrasp",
+  "condition": "realMove",
+  "source_sha256": "3925d2cf214777313addc97af78de4241748e44f33c67e0c0e07a2109b912cb7",
+  "original_shape": [
+    3833100,
+    4
+  ],
+  "original_dtype": "int16",
+  "original_clab": [
+    "hEOG_L",
+    "hEOG_R",
+    "vEOG_U",
+    "vEOG_D"
+  ],
+  "resolution": [
+    0.0339954700949885,
+    0.062426581816331136,
+    0.057665579224098706,
+    0.02027512239396373
+  ],
+  "native_hz": 2500.0,
+  "target_hz": 250.0,
+  "output_shape": [
+    150,
+    2,
+    1000
+  ],
+  "output_dtype": "float32",
+  "output_units": "uV (BBCI convention)",
+  "scaled": false,
+  "channel_order": [
+    "HEOG",
+    "VEOG"
+  ],
+  "bipolar_formula": {
+    "HEOG": "hEOG_L - hEOG_R",
+    "VEOG": "vEOG_U - vEOG_D"
+  },
+  "config_hash": "7680109cf29ddf698b2fe9f84e3547d4810a261f1a079bef1ed073809348b06e",
+  "guard": {
+    "guard_samples": 30202,
+    "guard_s": 12.0808,
+    "impulse_radius_samples": 4387,
+    "impulse_radius_s": 1.7548,
+    "impulse_array_len": 262144,
+    "impulse_energy_fraction": 0.999,
+    "step_settle_samples": 30202,
+    "step_settle_s": 12.0808,
+    "step_residual_fraction": 0.01,
+    "method": "max(symmetric_99.9pct_impulse_radius, 1pct_unit_step_settling)"
+  },
+  "blink_candidates": 969,
+  "blink_occupancy_pct": 16.11,
+  "deriv_spike_raw_hits_2500hz": {
+    "hEOG_L": 0,
+    "vEOG_U": 45,
+    "vEOG_D": 0,
+    "hEOG_R": 0
+  },
+  "plateau_detection": {
+    "hEOG_L": {
+      "n_runs": 0,
+      "flagged_pct": 0.0,
+      "intervals_s": []
+    },
+    "vEOG_U": {
+      "n_runs": 0,
+      "flagged_pct": 0.0,
+      "intervals_s": []
+    },
+    "vEOG_D": {
+      "n_runs": 0,
+      "flagged_pct": 0.0,
+      "intervals_s": []
+    },
+    "hEOG_R": {
+      "n_runs": 0,
+      "flagged_pct": 0.0,
+      "intervals_s": []
+    }
+  },
+  "qc_counts": {
+    "total": 150,
+    "PASS": 123,
+    "REVIEW": 26,
+    "FAIL": 1
+  },
+  "elapsed_s": 2.547,
+  "artifact_checksums": {
+    "epochs.npz": "3693cd7c8374b2a7b8a3ebd586290bb61a8282696e0a5d8f96d82f0124575ba3",
+    "trials.csv": "49f965351d2d1a4a3c089b06539120c348b149a75dbeee17c80689dbde316cb2"
+  }
+}

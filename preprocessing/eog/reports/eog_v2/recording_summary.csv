@@ -1,0 +1,5 @@
+recording_id,subject,session,task,condition,native_hz,target_hz,native_samples,continuous_250hz_shape,duration_s,missing_pct,blink_candidates,saccade_candidates,technical_artifact_intervals,total_trials,PASS,REVIEW,FAIL,loader_status,resampler_status,elapsed_s
+sub12_ses1_multigrasp_realMove,sub12,ses1,multigrasp,realMove,2500.0,250.0,5273200,"[527320, 2]",2109.28,1.9163,108,222,143,150,63,74,13,BLOCKED_BY_MISSING_SHARED_UTILITY,BLOCKED_BY_MISSING_SHARED_UTILITY,1.969
+sub23_ses1_multigrasp_realMove,sub23,ses1,multigrasp,realMove,2500.0,250.0,3833100,"[383310, 2]",1533.24,0.0,478,292,728,150,140,10,0,BLOCKED_BY_MISSING_SHARED_UTILITY,BLOCKED_BY_MISSING_SHARED_UTILITY,1.543
+sub23_ses1_reaching_realMove,sub23,ses1,reaching,realMove,2500.0,250.0,8414100,"[841410, 2]",3365.64,0.0,1318,501,776,300,284,16,0,BLOCKED_BY_MISSING_SHARED_UTILITY,BLOCKED_BY_MISSING_SHARED_UTILITY,3.497
+sub23_ses1_twist_realMove,sub23,ses1,twist,realMove,2500.0,250.0,2641600,"[264160, 2]",1056.64,0.0,266,186,541,100,94,6,0,BLOCKED_BY_MISSING_SHARED_UTILITY,BLOCKED_BY_MISSING_SHARED_UTILITY,1.064

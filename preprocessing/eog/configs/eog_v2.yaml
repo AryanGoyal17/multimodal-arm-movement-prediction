@@ -1,0 +1,72 @@
+# EOG_PREPROCESSING_V2.0 — Team-Compatible Causal Continuous Configuration
+pipeline_version: EOG_PREPROCESSING_V2.0
+conditions:
+  ME: realMove
+  MI: motorImagery
+source:
+  prefer_shared_loader: tools/load_data.py
+  units: uV
+  expected_channels: [hEOG_L, hEOG_R, vEOG_U, vEOG_D]
+  bipolar_formula:
+    HEOG: "hEOG_L - hEOG_R"
+    VEOG: "vEOG_U - vEOG_D"
+  time_origin: 0.0
+channels: [HEOG, VEOG]
+filter:
+  type: butterworth_bandpass_sos_causal
+  implementation: scipy.signal.sosfilt
+  order: 4
+  low_hz: 0.1
+  high_hz: 30.0
+  causal: true
+  zi_init_mode: steady_step
+  notch: false
+baseline:
+  method: none  # No whole-recording mean or additional resting baseline subtraction
+calibration:
+  training_sessions: [ses1, ses2]
+  held_out_sessions: [ses3]
+  blink_k: 4.0
+  saccade_k: 4.0
+  rms_k: 8.0
+blink:
+  method: causal_frozen_mad_veog
+  min_width_s: 0.06
+  max_width_s: 0.60
+  min_distance_s: 0.20
+  margin_s: 0.05
+  interpolate: false
+saccade:
+  method: causal_frozen_deriv_amp_heog
+  min_duration_s: 0.02
+  max_duration_s: 0.40
+  min_distance_s: 0.15
+  margin_s: 0.03
+  preserve_direction: true
+artifact_qc:
+  flat_s: 1.0
+  outlier_k: 8.0
+  plateau_min_duration_s: 0.25
+  plateau_min_abs_uv: 2000.0
+  plateau_max_deriv_uv_s: 500.0
+  plateau_max_window_std_uv: 25.0
+  jump_uv: 400.0
+  deriv_spike_k: 10.0
+  deriv_spike_min_uv_s: 50000.0
+  deriv_spike_dilation_s: 0.05
+  moving_rms_window_s: 1.0
+  moving_rms_mad_k: 8.0
+resample:
+  prefer_shared_utility: preprocessing/to_250hz.py
+  fallback_method: resample_poly_kaiser
+  target_hz: 250
+  kaiser_beta: 5.0
+continuous_output:
+  preserve_full_recording: true
+  shape_order: "(number_of_samples, 2)"
+  channels: [HEOG, VEOG]
+  pre_go_context_s: 3.0
+qc_evaluation:
+  window_s: [0.0, 4.0]
+  labels_only: true
+  never_delete_trials: true

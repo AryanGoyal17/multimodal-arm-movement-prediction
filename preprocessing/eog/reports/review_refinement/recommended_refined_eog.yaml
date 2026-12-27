@@ -1,0 +1,62 @@
+# CANDIDATE REFINED EOG CONFIGURATION (NOT YET ACTIVE — configs/eog.yaml PRESERVED UNTOUCHED)
+# Evidence (4 real ME recordings, N=700):
+#   PASS: 550 (78.57%) | REVIEW: 145 (20.71%) | FAIL: 5 (0.71%) | Usable: 695 (99.29%)
+#   Promoted REVIEW -> PASS: 161 (46 smooth physiological >500 uV flagged explicitly)
+#   Demoted PASS -> REVIEW: 19 (caught by linear moving-RMS / slope / HF checks)
+condition: realMove
+source:
+  units: uV  # BBCI convention (unstated in header; physiologically corroborated)
+  electrode_map:
+    EOG1: hEOG_L
+    EOG2: vEOG_U
+    EOG3: vEOG_D
+    EOG4: hEOG_R
+  marker_schema:
+    time_unit: sample
+    index_base: 1
+    marker_role: execution_onset
+  time_origin: 0.0
+channels: [HEOG, VEOG]
+filter:
+  order: 4
+  low_hz: 0.1
+  high_hz: 30.0
+  padtype: odd
+  notch: false
+baseline:
+  method: none  # bandpass-only (lowest |epoch_median| = 30.12 uV; no injected pre-cue variance)
+  window_s_relative_to_cue: [-1.0, 0.0]
+  min_clean_fraction: 0.8
+  missing: flag
+blink:
+  k: 4.0
+  min_width_s: 0.06
+  max_width_s: 0.60
+  min_distance_s: 0.20
+  margin_s: 0.05
+refined_qc:
+  deriv_spike_k: 10.0
+  deriv_spike_min_uv_s: 50000.0
+  ringing_radius_s: 1.755
+  moving_rms_window_s: 1.0
+  moving_rms_mad_k: 8.0
+  hf_power_ratio_max_20_30hz: 0.05
+  baseline_slope_max_uv_s: 100.0
+  physiological_amp_max_uv: 1000.0
+  physiological_deriv_max_uv_s: 30000.0
+  physiological_width_s: [0.06, 0.45]
+  severe_pop_amp_fail_uv: 1500.0
+  severe_pop_deriv_fail_uv_s: 100000.0
+resample:
+  target_hz: 250
+  kaiser_beta: 5.0
+epoch:
+  tmin_s: 0.0
+  tmax_s: 4.0
+qc:
+  flat_s: 1.0
+  outlier_k: 8.0
+  review_fraction: 0.15
+scaling:
+  enabled: false
+  training_manifest: null
