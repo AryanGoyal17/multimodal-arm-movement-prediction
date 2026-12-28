@@ -1,0 +1,101 @@
+{
+ "example": {
+  "recording": "sub23_ses1_reaching_realMove",
+  "start_s": 14.048,
+  "n_blinks_in_window": 15
+ },
+ "psd": {
+  "sub23_ses1_reaching_realMove": {
+   "central": {
+    "below_3hz": {
+     "step5_over_cache": 1.0931393766694433,
+     "eye_removed_over_step5": 0.43042053767570443
+    },
+    "8_30hz": {
+     "step5_over_cache": 1.0731372791248268,
+     "eye_removed_over_step5": 0.9940629029916486
+    }
+   },
+   "frontal": {
+    "below_3hz": {
+     "step5_over_cache": 0.9769102910379796,
+     "eye_removed_over_step5": 0.1968144596835096
+    },
+    "8_30hz": {
+     "step5_over_cache": 0.8718484819898241,
+     "eye_removed_over_step5": 0.7702185918704288
+    }
+   }
+  },
+  "sub12_ses1_reaching_realMove": {
+   "central": {
+    "below_3hz": {
+     "step5_over_cache": 0.784743753312171,
+     "eye_removed_over_step5": 0.37577945935997
+    },
+    "8_30hz": {
+     "step5_over_cache": 0.8994083394682598,
+     "eye_removed_over_step5": 0.963247908953136
+    }
+   },
+   "frontal": {
+    "below_3hz": {
+     "step5_over_cache": 0.9372689462149898,
+     "eye_removed_over_step5": 0.1045119662984807
+    },
+    "8_30hz": {
+     "step5_over_cache": 0.8749717331648107,
+     "eye_removed_over_step5": 0.48360203827992504
+    }
+   }
+  },
+  "sub03_ses1_reaching_realMove": {
+   "central": {
+    "below_3hz": {
+     "step5_over_cache": 0.9650612167886132,
+     "eye_removed_over_step5": 0.6820910388319358
+    },
+    "8_30hz": {
+     "step5_over_cache": 1.0517416069196914,
+     "eye_removed_over_step5": 1.0070700507022379
+    }
+   },
+   "frontal": {
+    "below_3hz": {
+     "step5_over_cache": 0.9912648639964076,
+     "eye_removed_over_step5": 0.22910234858678316
+    },
+    "8_30hz": {
+     "step5_over_cache": 1.0226555825296326,
+     "eye_removed_over_step5": 0.9151618523631118
+    }
+   }
+  }
+ },
+ "blink": {
+  "sub23": {
+   "n_blinks": 11784,
+   "V_peak_uv": 307.75213414080457,
+   "Fp1_at_peak_before_uv": 127.11644339807697,
+   "Fp2_at_peak_before_uv": 131.46353128294473,
+   "Fp1_at_peak_after_uv": 15.980414202838304,
+   "Fp2_at_peak_after_uv": 18.376634407678864
+  },
+  "sub12": {
+   "n_blinks": 12016,
+   "V_peak_uv": 541.0044467801981,
+   "Fp1_at_peak_before_uv": 194.8733228556626,
+   "Fp2_at_peak_before_uv": 220.18869039968783,
+   "Fp1_at_peak_after_uv": 25.071714401374976,
+   "Fp2_at_peak_after_uv": 35.93034840793267
+  },
+  "sub03": {
+   "n_blinks": 8615,
+   "V_peak_uv": 215.55438905529996,
+   "Fp1_at_peak_before_uv": 92.26209054838864,
+   "Fp2_at_peak_before_uv": 96.38213441211057,
+   "Fp1_at_peak_after_uv": 2.9568863968028243,
+   "Fp2_at_peak_after_uv": 3.9002231696363303
+  }
+ }
+}

@@ -1,3 +1,27 @@
 * text=auto
 *.npz binary
 *.npy binary
+
+# Files whose SHA-256 is recorded in saved results (code_sha256, converter_sha256) or checked by our code:
+# pin each file's line endings to the bytes it was hashed with, so that a checkout or a renormalisation can
+# never change the hash. Verify with: git check-attr text eol -- <file>
+preprocessing/to_250hz.py text eol=lf
+preprocessing/EEG/eeg_io.py text eol=lf
+preprocessing/EEG/filters.py text eol=lf
+preprocessing/EEG/spikes.py text eol=lf
+preprocessing/EEG/bad_channels.py text eol=lf
+preprocessing/EEG/eye.py text eol=lf
+preprocessing/EEG/pipeline.py text eol=lf
+preprocessing/EEG/run_pipeline.py text eol=lf
+preprocessing/EEG/stage2.py text eol=lf
+preprocessing/EEG/run_stage2.py text eol=lf
+preprocessing/EEG/eye_compare.py text eol=crlf
+tools/convert_eeg.py text eol=lf
+tools/convert_lossless.py text eol=crlf
+# Configs: config_hash is taken over the parsed YAML (line endings do not change it); pinned all the same.
+preprocessing/EEG/config.yaml text eol=lf
+preprocessing/EEG/config_stage2.yaml text eol=lf
+# Stage 3 (code_sha256 recorded in reports/stage3/safety/*.json and data/processed/eeg_v1_stage3)
+preprocessing/EEG/eye_final.py text eol=lf
+preprocessing/EEG/run_stage3.py text eol=lf
+preprocessing/EEG/config_stage3.yaml text eol=lf

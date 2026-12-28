@@ -1,5 +1,5 @@
 # Python 3.12.10 (pip freeze of .venv, 2026-12-15)
-# Added matplotlib and PyYAML (used by preprocessing/EMG)
+# 2026-12-23: PyYAML and matplotlib added (used by preprocessing/EEG), pinned to the installed versions
 h5py==3.16.0
 matplotlib==3.11.2
 numpy==2.5.5

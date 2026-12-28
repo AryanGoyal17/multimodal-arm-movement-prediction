@@ -1,0 +1,57 @@
+{
+ "tests": {
+  "1 450/450 recordings, all hashes match": {
+   "passed": true,
+   "detail": "450/450 recordings complete, every file's sha256 == info.json == manifest (2250 recording files + 75 subject files; manifest 2325); hash mismatches 0; shape/dtype problems 0; per session ses1: 150 recordings, 750 files, 27500 trial rows, hashes ok 150; ses2: 150 recordings, 750 files, 27500 trial rows, hashes ok 150; ses3: 150 recordings, 750 files, 27500 trial rows, hashes ok 150",
+   "seconds": 382.8
+  },
+  "2 trial rows in = out, original columns unchanged, prep_in_settling": {
+   "passed": true,
+   "detail": "rows in 82500, rows out 82500 (expected 82500); all 21 original columns identical as text, order kept, in all 450 recordings: True; trial ids unique and the same set: True; new columns ['hp_settling_overlap', 'spike_prep', 'spike_prep_n_channels', 'spike_action', 'spike_action_n_channels', 'eye_clean_available', 'prep_in_settling']; prep_in_settling True for 3 trials (expected 3); equal to hp_settling_overlap in every trial: True (both mark a preparation period [-3, 0) s that starts inside the 0-2054 sample settling time)",
+   "seconds": 12.1
+  },
+  "3 zero NaN in saved EEG": {
+   "passed": true,
+   "detail": "non-finite values in the 450 saved eeg.npy files: 0 {'ses1': 0, 'ses2': 0, 'ses3': 0}",
+   "seconds": 0.0
+  },
+  "4 causality (full vs first 60 %), 10 random session 1-2 recordings": {
+   "passed": true,
+   "detail": "seed 20261223, tolerance 1e-09: sub14_ses1_multigrasp_realMove (T=545390, first 327234): EEG rel diff 0.0e+00, spike mask True, trial flags (89 trials) True, saved == float32(recomputed) True; sub16_ses2_twist_realMove (T=254850, first 152910): EEG rel diff 0.0e+00, spike mask True, trial flags (59 trials) True, saved == float32(recomputed) True; sub20_ses1_multigrasp_MI (T=388920, first 233352): EEG rel diff 0.0e+00, spike mask True, trial flags (89 trials) True, saved == float32(recomputed) True; sub21_ses1_twist_MI (T=292350, first 175410): EEG rel diff 0.0e+00, spike mask True, trial flags (53 trials) True, saved == float32(recomputed) True; sub21_ses1_twist_realMove (T=256540, first 153924): EEG rel diff 0.0e+00, spike mask True, trial flags (59 trials) True, saved == float32(recomputed) True; sub22_ses1_multigrasp_realMove (T=391260, first 234756): EEG rel diff 0.0e+00, spike mask True, trial flags (91 trials) True, saved == float32(recomputed) True; sub22_ses1_reaching_MI (T=838160, first 502896): EEG rel diff 0.0e+00, spike mask True, trial flags (179 trials) True, saved == float32(recomputed) True; sub23_ses1_reaching_realMove (T=841410, first 504846): EEG rel diff 0.0e+00, spike mask True, trial flags (179 trials) True, saved == float32(recomputed) True; sub23_ses2_twist_realMove (T=258950, first 155370): EEG rel diff 0.0e+00, spike mask True, trial flags (59 trials) True, saved == float32(recomputed) True; sub24_ses2_twist_realMove (T=260720, first 156432): EEG rel diff 0.0e+00, spike mask True, trial flags (59 trials) True, saved == float32(recomputed) True",
+   "seconds": 78.4
+  },
+  "5 average reference zero": {
+   "passed": true,
+   "detail": "float64 before saving, max |mean of 61 channels| / max |x|: sessions 1-2 max 3.1e-16 over 300 recordings; session 3: 150/150 within tolerance (value not reported); recomputed in the causality test 5.9e-17; tolerance 1e-12",
+   "seconds": 0.5
+  },
+  "6 pilot signals identical to stage 1": {
+   "passed": true,
+   "detail": "36 pilot recordings: 108/108 signal files (eeg, spike_mask, spike_logptp) byte-identical to stage 1 (sha256 vs the stage 1 manifest); trials.csv: all stage 1 columns identical, prep_in_settling the only addition, in 36/36; spike limits, repair matrix and bad-channel list identical for the 3 pilot subjects: True",
+   "seconds": 21.0
+  },
+  "7 settings from sessions 1-2 only, step settings unchanged": {
+   "passed": true,
+   "detail": "data files opened while learning settings, by session: only [1, 2] for all 25 subjects: True; 4 settings-phase runs, none opened another session: True; step sections ['input', 'reference', 'highpass', 'statistics', 'spikes', 'bad_channels', 'spline', 'eye'] equal to config.yaml: True; k = 6.0; inside the settings guard, opening a session-3 signal file is refused before it is opened: True",
+   "seconds": 0.0
+  },
+  "8 no eye weights / eye-cleaned EEG saved; sealed file written": {
+   "passed": true,
+   "detail": "files with 'eye' or 'clean' in the name under the output folder: 0; sealed session-3 channel-quality file exists and matches the sha256 recorded when it was written: True (content not read)",
+   "seconds": 0.4
+  }
+ },
+ "causality_recordings": [
+  "sub14_ses1_multigrasp_realMove",
+  "sub16_ses2_twist_realMove",
+  "sub20_ses1_multigrasp_MI",
+  "sub21_ses1_twist_MI",
+  "sub21_ses1_twist_realMove",
+  "sub22_ses1_multigrasp_realMove",
+  "sub22_ses1_reaching_MI",
+  "sub23_ses1_reaching_realMove",
+  "sub23_ses2_twist_realMove",
+  "sub24_ses2_twist_realMove"
+ ],
+ "ses3_files_opened_by_tests": 1050
+}

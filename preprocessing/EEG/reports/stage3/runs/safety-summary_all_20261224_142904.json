@@ -1,0 +1,60 @@
+{
+ "phase": "safety-summary",
+ "subjects": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "failed": [],
+ "config_hash": "03792720b9005bf4cf224297d38a2449376e1bd053524a4460e609460322336d",
+ "seconds": 1.8,
+ "data_files_opened": 17,
+ "by_session": {},
+ "session3_or_sealed_opened": 0,
+ "decision": {
+  "slow": {
+   "tested_method": "C_120s",
+   "passed": true,
+   "method": "C_120s",
+   "medians_at_rule_leak": {
+    "slow_wave 1->2": 99.9904046249908,
+    "slow_wave 2->1": 100.09045911060669
+   },
+   "limitation": false
+  },
+  "rhythm": {
+   "tested_method": "D_300s",
+   "passed": true,
+   "method": "D_300s",
+   "medians_at_rule_leak": {
+    "burst_10hz 1->2": 100.03093280528813,
+    "burst_10hz 2->1": 100.11728502905515,
+    "burst_20hz 1->2": 100.04367813250286,
+    "burst_20hz 2->1": 100.12249944192266
+   },
+   "limitation": false
+  }
+ }
+}

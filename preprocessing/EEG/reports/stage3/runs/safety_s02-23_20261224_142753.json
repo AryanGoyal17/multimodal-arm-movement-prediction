@@ -1,0 +1,22 @@
+{
+ "phase": "safety",
+ "subjects": [
+  2,
+  5,
+  8,
+  11,
+  14,
+  17,
+  20,
+  23
+ ],
+ "failed": [],
+ "config_hash": "03792720b9005bf4cf224297d38a2449376e1bd053524a4460e609460322336d",
+ "seconds": 2419.3,
+ "data_files_opened": 1305,
+ "by_session": {
+  "1": 624,
+  "2": 624
+ },
+ "session3_or_sealed_opened": 0
+}

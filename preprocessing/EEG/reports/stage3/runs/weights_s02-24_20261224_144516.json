@@ -1,0 +1,26 @@
+{
+ "phase": "weights",
+ "subjects": [
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16,
+  18,
+  20,
+  22,
+  24
+ ],
+ "failed": [],
+ "config_hash": "03792720b9005bf4cf224297d38a2449376e1bd053524a4460e609460322336d",
+ "seconds": 950.7,
+ "data_files_opened": 2129,
+ "by_session": {
+  "1": 1008,
+  "2": 1008
+ },
+ "session3_or_sealed_opened": 0
+}

@@ -1,0 +1,31 @@
+{
+ "config_hash": "5ef5625cb5cb1e53f222d1771b72beb7c4446651d01f78a8cf2ba69f2dbf00c9",
+ "data_files_opened": 52,
+ "elapsed_s": 44.9,
+ "end": 1798038748.895164,
+ "log": [
+  "phase settings; config 5ef5625cb5cb; subjects [23]",
+  "  A sub23_ses1_reaching_realMove: 841410 samples, 3339 usable windows",
+  "  A sub23_ses1_reaching_MI: 844990 samples, 3362 usable windows",
+  "  A sub23_ses1_multigrasp_realMove: 383310 samples, 1515 usable windows",
+  "  A sub23_ses1_multigrasp_MI: 394600 samples, 1514 usable windows",
+  "  A sub23_ses1_twist_realMove: 264160 samples, 1006 usable windows",
+  "  A sub23_ses1_twist_MI: 259380 samples, 1006 usable windows",
+  "  A sub23_ses2_reaching_realMove: 835900 samples, 3327 usable windows",
+  "  A sub23_ses2_reaching_MI: 834230 samples, 3323 usable windows",
+  "  A sub23_ses2_multigrasp_realMove: 379820 samples, 1506 usable windows",
+  "  A sub23_ses2_multigrasp_MI: 382260 samples, 1514 usable windows",
+  "  A sub23_ses2_twist_realMove: 258950 samples, 1005 usable windows",
+  "  A sub23_ses2_twist_MI: 276140 samples, 1005 usable windows",
+  "sub23: bad [] (0); k=6 flagged cells 0.080 % (good ch.), windows 1.20 % (44.9 s)"
+ ],
+ "phase": "settings",
+ "sessions_of_opened_files": {
+  "1": 24,
+  "2": 24
+ },
+ "start": 1798038703.969698,
+ "subjects": [
+  23
+ ]
+}

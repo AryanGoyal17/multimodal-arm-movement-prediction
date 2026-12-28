@@ -1,0 +1,44 @@
+{
+ "config_hash": "5ef5625cb5cb1e53f222d1771b72beb7c4446651d01f78a8cf2ba69f2dbf00c9",
+ "data_files_opened": 3301,
+ "elapsed_s": 342.1,
+ "end": 1798041721.2662144,
+ "log": [
+  "phase finish; config 5ef5625cb5cb; subjects [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]",
+  "finish: 450 recordings, 82500 trial rows, 2325 files in the manifest, 57.98 GB, skipped subjects []"
+ ],
+ "phase": "finish",
+ "sessions_of_opened_files": {
+  "1": 1050,
+  "2": 1050,
+  "3": 1050
+ },
+ "start": 1798041379.1741126,
+ "subjects": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ]
+}
