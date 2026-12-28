@@ -32,3 +32,5 @@ reports/emg_condition_check_trials.csv
 reports/session3_channel_quality_SEALED.csv
 reports/emg_flowchart_sample/*.csv
 reports/emg_flowchart_sample/*.csv.gz
+.DS_Store
+preprocessing/EOG/outputs/
