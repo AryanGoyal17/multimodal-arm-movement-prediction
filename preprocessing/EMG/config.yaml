@@ -1,0 +1,136 @@
+# Shared configuration for EMG preprocessing (Bhavya Goyal).
+# All tunable parameters live here so switching data-v1 -> data-v2 requires only config changes.
+
+active_profile: data-v1
+
+paths:
+  data_root: data/EXO-Project-Data
+  output_root: data/processed/emg_conditioning
+  pipeline_output_root: data/processed/emg_pipeline
+  figures_dir: data/processed/emg_conditioning/figures
+
+data_constraints:
+  modality: emg
+  expected_fs_hz: 2500.0
+  expected_channels: [EMG_1, EMG_2, EMG_3, EMG_4, EMG_5, EMG_6, EMG_ref]
+  muscle_channels: [EMG_1, EMG_2, EMG_3, EMG_4, EMG_5, EMG_6]
+  reference_channel: EMG_ref
+  subtract_emg_ref: false             # EMG_ref is movement-modulated; never subtract automatically
+  units: uV
+  allowed_sessions: [1, 2]
+  forbidden_sessions: [3]             # held-out test set: blocked loudly during development/calibration
+
+dc_offset:
+  # Empirical evidence on data-v1 sample + reports/gigadb_docs_summary.md points to raw EMG
+  # with slow-drifting electrode DC offsets (not rectified). Full RawData.tar.gz confirmation
+  # is still tracked as an open project gate per data/EXO-Project-Data/README.md.
+  rawdata_confirmed: false
+  status: provisional_pending_rawdata_confirmation
+  method: highpass_filter             # causal high-pass removes DC without whole-recording mean subtraction
+  filter_init: first_sample           # zi = sosfilt_zi(sos) * run[0] avoids DC step transient
+
+notch:
+  # Only enable when narrowband line noise is significant inside the usable passband.
+  # On data-v1, 50/60 Hz are already -37 to -60 dB below the 20-30 Hz passband due to the
+  # authors' causal ~45 Hz Chebyshev II low-pass, so notch is disabled by default.
+  # On full-band data-v2 (South Korea 60 Hz mains, seen at +14.4 dB SNR in sub12), enable as needed.
+  enabled: false
+  freqs_hz: [60.0, 120.0, 180.0]
+  quality_factor: 30.0
+  detection_snr_db: 10.0
+
+artifacts:
+  # Strictly causal, identical rules for ME and MI. Marks samples in a separate artifact_mask
+  # without deleting, replacing, interpolating, or reconstructing any sample.
+  abs_uv_max: 500.0                   # extreme high-passed amplitude excursion (uV); p99.99 is 177-537 uV in data-v1
+  step_uv_max: 50.0                   # causal |x[t] - x[t-1]| jump threshold (uV/sample); p99.99 is 14-44 uV
+  flat_window_s: 0.5                  # trailing causal window duration for stuck/flatline detection
+  flat_max_abs_diff_uv: 0.1           # flat if max trailing |x[t]-x[t-1]| is below this (uV)
+  mark_settling_as_artifact: false    # settling stays in settling_mask (separate from artifact_mask)
+
+envelope:
+  rectify: true                       # mandatory full-wave abs() on EMG_1..EMG_6 after high-pass filtering
+  lowpass_hz: 5.0
+  lowpass_order: 4
+  settling_tolerance: 0.01
+  settling_search_s: 10.0
+  group_delay_eval_hz: [0.5, 1.0, 2.0, 5.0]
+  downsample_method: to_250hz         # reuses preprocessing/to_250hz.py (441-tap FIR, 88 ms look-ahead)
+  target_fs_hz: 250.0
+
+resting_level:
+  # Subject- and muscle-specific resting baseline from sessions 1-2 only (never session 3).
+  # Uses post-code-8 rest windows only; preparation period (cue - 3..0 s) is never used as rest.
+  calibration_sessions: [1, 2]
+  rest_windows_s:
+    reaching: [2.0, 3.9]
+    multigrasp: [1.0, 3.0]
+    twist: [1.0, 3.0]
+  exclude_unlabeled: true
+  exclude_artifacts: true
+  exclude_settling: true
+  min_valid_rest_samples: 2500        # >= 1.0 s @ 2500 Hz per subject x muscle
+  mad_to_sd: 1.4826
+
+activity_detection:
+  # Reuses reports/emg_onset_check.md rule (theta = mean + 3 * std, sustained 100 ms),
+  # adapted to use subject-specific session 1-2 valid rest windows instead of cue - 1..0 s.
+  # mean_std is used because the rectified 5 Hz envelope is strongly right-skewed (SD ~ 2x MAD).
+  # Identical rule is applied to both ME and MI trials.
+  threshold_mode: mean_std            # mean_std (repo E3-B rule) | robust_mad
+  k_sigma: 3.0
+  sustained_s: 0.100
+  search_window_s: [0.0, 4.0]         # relative to cue onset
+  min_valid_fraction: 0.90            # below this -> "insufficient_data" instead of "not_detected"
+  exclude_artifacts: true
+  exclude_settling: true
+
+profiles:
+  data-v1:
+    description: >-
+      Authors' converted data (~45 Hz causal Chebyshev II low-pass already applied; usable up to ~45 Hz).
+      20 Hz causal 4th-order Butterworth high-pass removes DC offsets (2.8-22.6 mV) and <20 Hz drift
+      while keeping added group delay low (29.4 / 12.0 / 5.9 ms at 20 / 30 / 40 Hz).
+      Not treated as full-band EMG; optional bandpass [20, 45] Hz remains configurable.
+    usable_max_hz: 45.0
+    filter:
+      kind: highpass                  # highpass | bandpass | lowpass
+      order: 4
+      hz: 20.0
+      settling_tolerance: 0.01
+      settling_search_s: 10.0
+    notch:
+      enabled: false
+    group_delay_eval_hz: [20.0, 30.0, 40.0]
+
+  data-v2:
+    description: >-
+      Future full-band raw EMG (RawData.tar.gz, no authors' ~45 Hz low-pass).
+      Config-ready template: adjust hz/notch strictly from sessions 1-2 once data-v2 is available.
+    usable_max_hz: 1250.0
+    filter:
+      kind: bandpass
+      order: 4
+      hz: [20.0, 450.0]
+      settling_tolerance: 0.01
+      settling_search_s: 10.0
+    notch:
+      enabled: true
+      freqs_hz: [60.0, 120.0, 180.0]
+      quality_factor: 30.0
+    group_delay_eval_hz: [20.0, 50.0, 100.0, 200.0]
+
+diagnostics:
+  welch_segment_s: 4.0
+  welch_window: hann
+  waveform_window_s: 10.0
+  psd_fmin_hz: 0.1
+  psd_fmax_hz: 120.0
+  line_check_freqs_hz: [50.0, 60.0, 100.0, 120.0, 150.0, 180.0]
+  spike_scan_band_hz: [2.0, 48.0]
+  spike_snr_db: 6.0
+  dpi: 150
+
+tests:
+  causality_fraction: 0.6
+  causality_rel_tol: 1.0e-9

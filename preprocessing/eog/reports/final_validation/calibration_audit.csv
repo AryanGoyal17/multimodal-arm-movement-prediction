@@ -1,0 +1,5 @@
+recording_id,sha256_match,fs_hz,shape,dtype,clab,resolution,n_move_trials,move_to_rest_min_s,move_to_rest_med_s,move_to_rest_max_s,pos_orig_1based_verified
+sub23_ses1_reaching_realMove,True,2500.0,"(8414100, 4)",int16,hEOG_L;hEOG_R;vEOG_U;vEOG_D,0.03615741;0.03670222;0.04404188;0.02207249,300,4.01,4.0172,4.0244,True
+sub23_ses1_multigrasp_realMove,True,2500.0,"(3833100, 4)",int16,hEOG_L;hEOG_R;vEOG_U;vEOG_D,0.03399547;0.06242658;0.05766558;0.02027512,150,4.0248,4.0368,4.07,True
+sub23_ses1_twist_realMove,True,2500.0,"(2641600, 4)",int16,hEOG_L;hEOG_R;vEOG_U;vEOG_D,0.02163921;0.05190461;0.03356263;0.01107747,100,4.0152,4.018,4.022,True
+sub12_ses1_multigrasp_realMove,True,2500.0,"(5273200, 4)",int16,hEOG_L;hEOG_R;vEOG_U;vEOG_D,0.11197505;0.02169675;0.04802317;0.01758482,150,4.0172,4.0408,4.2732,True

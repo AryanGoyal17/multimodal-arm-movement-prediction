@@ -1,0 +1,10 @@
+category,count_of_287_review,pct_of_287_review,sub23_count,sub12_count
+large_physiological_eye_movements,126,43.9,69,57
+normal_blinks,180,62.72,152,28
+possible_saccades,86,29.97,66,20
+electrode_pops,3,1.05,1,2
+baseline_instability,57,19.86,4,53
+excessive_amplitude,136,47.39,72,64
+high_frequency_noise,0,0.0,0,0
+signal_discontinuities,2,0.7,0,2
+other_unidentified,0,0.0,0,0

@@ -1,0 +1,8 @@
+recording_id,check,expected,measured,status,detail
+sub23_ses1_reaching_realMove,metadata_units_unscaled,"uV, scaled=False, [HEOG, VEOG]","uV, scaled=False, ['HEOG', 'VEOG']",PASS,
+sub23_ses1_reaching_realMove,artifact_checksums,exact SHA-256 match,match,PASS,
+sub23_ses1_reaching_realMove,npz_csv_alignment,"exact 1:1 IDs, onsets, valid flags",N=300 exact match,PASS,
+sub23_ses1_reaching_realMove,valid_rows_finite,all valid rows finite,True,PASS,
+sub23_ses1_reaching_realMove,source_row_reconciliation,exact match (300 rows),300 rows matched,PASS,
+sub23_ses1_reaching_realMove,independent_onset_check,"exact floor(t*250+0.5) on trials [1, 146, 299]",exact match,PASS,
+sub23_ses1_reaching_realMove,waveform_reconstruction,"rtol=1e-05, atol=0.0001 uV on trials [1, 146, 299]",max_abs_err=0.000e+00 uV,PASS,

@@ -1,0 +1,5 @@
+recording_id,subject,session,task,condition,disposition,n_trials,n_valid,n_invalid,n_review,elapsed_s,detail
+sub12_ses1_multigrasp_realMove,sub12,ses1,multigrasp,realMove,PROCESSED_OK,150,130,20,150,2.112,Real recording
+sub23_ses1_multigrasp_realMove,sub23,ses1,multigrasp,realMove,PROCESSED_OK,150,118,32,150,1.555,Real recording
+sub23_ses1_reaching_realMove,sub23,ses1,reaching,realMove,PROCESSED_OK,300,273,27,300,3.578,Real recording
+sub23_ses1_twist_realMove,sub23,ses1,twist,realMove,PROCESSED_OK,100,60,40,100,1.049,Real recording

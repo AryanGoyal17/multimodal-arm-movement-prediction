@@ -1,0 +1,231 @@
+{
+  "recording_id": "sub01_ses1_reaching_realMove_2500hz",
+  "source_path": "/Users/shreyakhosla/.gemini/antigravity/scratch/exo_eog_project/synthetic_fixtures/sub01_ses1_reaching_realMove_2500hz.npz",
+  "source_sha256": "efbd75bed2e4faf28b14b3e9e8d1b9ea69d5fb5bb11f233c3c685b4f8e1db8fb",
+  "format": "npz",
+  "subject": "sub01",
+  "session": "ses1",
+  "task": "reaching",
+  "condition": "realMove",
+  "synthetic_fixture": true,
+  "native_hz": 2500.0,
+  "target_hz": 250.0,
+  "units_raw": "uV",
+  "conversion_to_uv": 1.0,
+  "time_origin_s": 0.0,
+  "channel_map": [
+    {
+      "source_column": 0,
+      "original_label": "EOG1",
+      "electrode_identity": "EOG1",
+      "reference": "synthetic_common_mode",
+      "raw_unit": "uV",
+      "canonical_unit": "uV",
+      "header_resolution": 1.0,
+      "conversion_to_uv": 1.0,
+      "evidence": "file_header_exact_EOG1_4_labels"
+    },
+    {
+      "source_column": 1,
+      "original_label": "EOG2",
+      "electrode_identity": "EOG2",
+      "reference": "synthetic_common_mode",
+      "raw_unit": "uV",
+      "canonical_unit": "uV",
+      "header_resolution": 1.0,
+      "conversion_to_uv": 1.0,
+      "evidence": "file_header_exact_EOG1_4_labels"
+    },
+    {
+      "source_column": 2,
+      "original_label": "EOG3",
+      "electrode_identity": "EOG3",
+      "reference": "synthetic_common_mode",
+      "raw_unit": "uV",
+      "canonical_unit": "uV",
+      "header_resolution": 1.0,
+      "conversion_to_uv": 1.0,
+      "evidence": "file_header_exact_EOG1_4_labels"
+    },
+    {
+      "source_column": 3,
+      "original_label": "EOG4",
+      "electrode_identity": "EOG4",
+      "reference": "synthetic_common_mode",
+      "raw_unit": "uV",
+      "canonical_unit": "uV",
+      "header_resolution": 1.0,
+      "conversion_to_uv": 1.0,
+      "evidence": "file_header_exact_EOG1_4_labels"
+    }
+  ],
+  "bipolar_definition": {
+    "HEOG": "EOG1 - EOG4",
+    "VEOG": "EOG2 - EOG3"
+  },
+  "config_hash": "4427f1a0e8feb6755152ee064868325006757076dcd9f629545c9defc150f66e",
+  "filter": {
+    "order": 4,
+    "low_hz": 0.1,
+    "high_hz": 30.0,
+    "padtype": "odd",
+    "notch": false
+  },
+  "guard": {
+    "guard_samples": 30202,
+    "guard_s": 12.0808,
+    "impulse_radius_samples": 4387,
+    "impulse_radius_s": 1.7548,
+    "impulse_array_len": 262144,
+    "impulse_energy_fraction": 0.999,
+    "step_settle_samples": 30202,
+    "step_settle_s": 12.0808,
+    "step_residual_fraction": 0.01,
+    "method": "max(symmetric_99.9pct_impulse_radius, 1pct_unit_step_settling)"
+  },
+  "filter_blocks": {
+    "n_blocks": 2,
+    "short_blocks_no_filter": 0,
+    "short_blocks_no_clean_interior": 0,
+    "padlen_samples": 27,
+    "blocks": [
+      {
+        "block_id": 0,
+        "start_sample": 0,
+        "end_sample_excl": 190000,
+        "length_samples": 190000,
+        "status": "OK",
+        "has_clean_interior": true,
+        "clean_start_sample": 30202,
+        "clean_end_sample_excl": 159798
+      },
+      {
+        "block_id": 1,
+        "start_sample": 200000,
+        "end_sample_excl": 462500,
+        "length_samples": 262500,
+        "status": "OK",
+        "has_clean_interior": true,
+        "clean_start_sample": 230202,
+        "clean_end_sample_excl": 432298
+      }
+    ]
+  },
+  "blink_detector": {
+    "detector_available": true,
+    "any_block_unavailable": false,
+    "n_candidates": 7,
+    "blink_fraction_of_valid": 0.009542541436464089,
+    "k": 4.0,
+    "min_width_s": 0.06,
+    "max_width_s": 0.6,
+    "min_distance_s": 0.2,
+    "margin_s": 0.05,
+    "blocks": [
+      {
+        "block_id": 0,
+        "start_sample": 0,
+        "end_sample_excl": 190000,
+        "detector_available": true,
+        "reason": "OK",
+        "median_uv": -0.2793748347934891,
+        "robust_sigma_uv": 2.4046344925243837,
+        "threshold_uv": 9.618537970097535,
+        "n_candidates": 3,
+        "n_merged_intervals": 3
+      },
+      {
+        "block_id": 1,
+        "start_sample": 200000,
+        "end_sample_excl": 462500,
+        "detector_available": true,
+        "reason": "OK",
+        "median_uv": -0.0019826168352278795,
+        "robust_sigma_uv": 2.399983247323745,
+        "threshold_uv": 9.59993298929498,
+        "n_candidates": 4,
+        "n_merged_intervals": 4
+      }
+    ]
+  },
+  "baseline": {
+    "window_s_relative_to_cue": [
+      -1.0,
+      0.0
+    ],
+    "min_clean_fraction": 0.8,
+    "missing": "flag"
+  },
+  "resample": {
+    "mode": "resample_poly",
+    "up": 1,
+    "down": 10,
+    "native_hz": 2500.0,
+    "target_hz": 250.0,
+    "kaiser_beta": 5.0,
+    "n_native": 462500,
+    "n_out": 46250,
+    "n_blocks": 2
+  },
+  "resample_blocks": [
+    {
+      "block_id": 0,
+      "native_start": 0,
+      "native_end_excl": 190000,
+      "aligned_start": 0,
+      "aligned_end_excl": 190000,
+      "trim_head_samples": 0,
+      "trim_tail_samples": 0,
+      "out_start": 0,
+      "out_end_excl": 19000,
+      "status": "OK"
+    },
+    {
+      "block_id": 1,
+      "native_start": 200000,
+      "native_end_excl": 462500,
+      "aligned_start": 200000,
+      "aligned_end_excl": 462500,
+      "trim_head_samples": 0,
+      "trim_tail_samples": 0,
+      "out_start": 20000,
+      "out_end_excl": 46250,
+      "status": "OK"
+    }
+  ],
+  "epoch": {
+    "tmin_s": 0.0,
+    "tmax_s": 4.0
+  },
+  "qc_summary": {
+    "total_trials": 15,
+    "valid_trials": 10,
+    "invalid_trials": 5,
+    "review_trials": 15,
+    "union_invalid_or_review": 15,
+    "review_fraction": 1.0,
+    "review_threshold": 0.15,
+    "recording_flagged_for_review": true
+  },
+  "welch_freq_resolution_raw_hz": 0.25,
+  "welch_freq_resolution_filt_hz": 0.25,
+  "eeg_alignment_audit": null,
+  "elapsed_s": 0.21700383303686976,
+  "created_utc": "2026-12-24T16:43:38.555247+00:00",
+  "exo_eog_version": "0.1.0",
+  "python_version": "3.14.6",
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.18.0",
+  "pandas_version": "3.0.3",
+  "scaled": false,
+  "output_units": "uV",
+  "channel_order": [
+    "HEOG",
+    "VEOG"
+  ],
+  "artifact_checksums": {
+    "epochs.npz": "7cea58ecbe8fd41ef9f9eaebe6601a01b6d455076ea913168407068f8ec0dbba",
+    "trials.csv": "ff7e43d740e6e85c04f3264bd8c3431ed44680c93592411f03e73c5d82eb7694",
+    "intervals.csv": "7600d7654c10faaba7d247094407c402e2aaa4a578d6ce7fecb6cbfb518e40bf"
+  }
+}

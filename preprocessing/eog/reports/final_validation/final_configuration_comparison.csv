@@ -1,0 +1,5 @@
+configuration,total_trials,clean_pass_trials,review_trials,failed_trials,clean_retention_pct,artifact_contamination_pct,mean_abs_epoch_median_uv,mean_abs_slope_uv_s,mean_rms_uv,pearson_r_heog,pearson_r_veog,psd_ratio_0.1_4hz,psd_ratio_4_12hz,psd_ratio_12_30hz,elapsed_s
+baseline_v1,700,581,0,119,83.0,17.0,44.67,15.54,133.62,0.92141,0.909322,1.0,1.0,1.0,8.46
+adaptive_clean_rest_1.0s,700,671,0,29,95.86,4.14,44.67,15.54,133.62,0.92141,0.909309,1.0,1.0,1.0,8.47
+bandpass_only_optimised,700,698,0,2,99.71,0.29,30.12,15.54,119.61,1.0,1.0,1.0,1.0,1.0,8.4
+quality_validated_bp_only,700,408,287,5,58.29,41.71,30.12,15.54,119.61,1.0,1.0,1.0,1.0,1.0,8.4

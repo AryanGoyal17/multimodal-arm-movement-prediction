@@ -1,0 +1,17 @@
+recording_id,channel,mad_flagged_samples_250,mad_flagged_pct,mad_thresh_uv,deriv_raw_hits_2500,deriv_flagged_samples_250,deriv_flagged_pct,deriv_thresh_uv_s,ringing_1.755s_flagged_pct,var_flagged_samples_250,var_flagged_pct,var_thresh_std_uv
+sub23_ses1_reaching_realMove,hEOG_L,4353,0.517,194.27,0,0,0.0,50000.0,0.0,0,0.0,5796.4
+sub23_ses1_reaching_realMove,vEOG_U,2066,0.246,339.02,0,0,0.0,50000.0,0.0,0,0.0,11778.8
+sub23_ses1_reaching_realMove,vEOG_D,2278,0.271,249.23,0,0,0.0,50000.0,0.0,0,0.0,7118.5
+sub23_ses1_reaching_realMove,hEOG_R,5771,0.686,128.42,0,0,0.0,50000.0,0.0,0,0.0,2072.28
+sub23_ses1_multigrasp_realMove,hEOG_L,2394,0.625,193.54,0,0,0.0,50000.0,0.0,0,0.0,3472.5
+sub23_ses1_multigrasp_realMove,vEOG_U,5277,1.377,245.54,45,31,0.008,50000.0,0.237,0,0.0,66747.72
+sub23_ses1_multigrasp_realMove,vEOG_D,1348,0.352,227.01,0,0,0.0,50000.0,0.0,0,0.0,7013.93
+sub23_ses1_multigrasp_realMove,hEOG_R,3556,0.928,143.64,0,0,0.0,50000.0,0.0,0,0.0,1667.13
+sub23_ses1_twist_realMove,hEOG_L,1604,0.607,170.68,0,0,0.0,50000.0,0.0,0,0.0,2464.23
+sub23_ses1_twist_realMove,vEOG_U,2999,1.135,256.76,0,0,0.0,50000.0,0.0,0,0.0,57854.42
+sub23_ses1_twist_realMove,vEOG_D,577,0.218,219.42,0,0,0.0,50000.0,0.0,0,0.0,4533.5
+sub23_ses1_twist_realMove,hEOG_R,2044,0.774,153.91,0,0,0.0,50000.0,0.0,0,0.0,2787.82
+sub12_ses1_multigrasp_realMove,hEOG_L,19006,3.604,2292.32,1589,1076,0.204,50000.0,2.708,0,0.0,16840.0
+sub12_ses1_multigrasp_realMove,vEOG_U,2485,0.471,920.46,0,0,0.0,50000.0,0.0,0,0.0,6109068.84
+sub12_ses1_multigrasp_realMove,vEOG_D,0,0.0,716.86,0,0,0.0,50000.0,0.0,0,0.0,120784.34
+sub12_ses1_multigrasp_realMove,hEOG_R,100,0.019,585.19,0,0,0.0,50000.0,0.0,0,0.0,23570.66

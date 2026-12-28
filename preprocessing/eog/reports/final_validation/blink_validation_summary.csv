@@ -1,0 +1,5 @@
+recording_id,n_candidates,pos_count,pos_pct,neg_count,neg_pct,amp_median_uv,amp_iqr_uv,width_median_s,width_iqr_s,prom_median_uv,hv_abs_corr_median
+sub23_ses1_reaching_realMove,2044,1646,80.5,398,19.5,346.6,93.5,0.114,0.12,345.8,0.671
+sub23_ses1_multigrasp_realMove,969,769,79.4,200,20.6,317.3,122.4,0.117,0.121,316.2,0.578
+sub23_ses1_twist_realMove,629,496,78.9,133,21.1,307.9,118.0,0.111,0.11,306.6,0.48
+sub12_ses1_multigrasp_realMove,393,392,99.7,1,0.3,723.4,146.0,0.153,0.062,716.5,0.607
